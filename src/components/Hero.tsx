@@ -157,7 +157,7 @@ export function Hero() {
             },
             {
               label: "Virtualization & Linux",
-              value: "VMware vSphere · RHEL 10 (RH124 / RH134)",
+              value: "VMware vSphere 8 · RHEL 10 (RH124/134)",
             },
             {
               label: "Containers & Orchestration",
