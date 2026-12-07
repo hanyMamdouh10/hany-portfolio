@@ -87,104 +87,8 @@ export const ARCHITECTURE_PILLARS: PillarItem[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: "aws-multi-tier",
-    index: "01",
-    diagramId: "aws-vpc",
-    filterGroup: "cloud",
-    category: "AWS Cloud Infrastructure",
-    title: "Multi-AZ High-Availability Web Architecture",
-    summary:
-      "Production-grade AWS reference architecture balancing uptime, automated scaling, and strict private network isolation.",
-    architectureDecision:
-      "Selected EC2 Auto Scaling with Managed Multi-AZ RDS over Kubernetes (EKS) to eliminate fixed control-plane cost and operational overhead for stateless workloads.",
-    outcomes: [
-      "Segmented VPC across two Availability Zones with Public, Private App, and Isolated Data subnets.",
-      "Automated horizontal scaling via CloudWatch alarms and routed S3/CloudWatch privately through VPC Endpoints.",
-      "Hardened by design with IMDSv2 enforced on launch templates, chained Security Groups, and least-privilege IAM roles.",
-    ],
-    metrics: [
-      { label: "Resilience", value: "Multi-AZ Active" },
-      { label: "DB Exposure", value: "0 Public IPs" },
-      { label: "Scaling", value: "Automated ASG" },
-    ],
-    stack: ["AWS VPC", "EC2 ASG", "Multi-AZ RDS", "ALB", "VPC Endpoints", "IAM", "CloudWatch"],
-    repoUrl: "https://github.com/hanyMamdouh22",
-  },
-  {
-    id: "teachflow-ai",
-    index: "02",
-    diagramId: "teachflow",
-    filterGroup: "containers-ai",
-    category: "Containerized Microservices & RAG",
-    title: "TeachFlow AI — Full-Stack Vector Platform",
-    summary:
-      "Multi-container platform transforming technical PDFs into structured scripts and live-coding plans using unified relational + vector search.",
-    architectureDecision:
-      "Consolidated vector embeddings inside PostgreSQL (pgvector) instead of a separate managed vector DB—keeping metadata and vectors within one ACID transaction boundary.",
-    outcomes: [
-      "Orchestrated four decoupled services (Next.js, FastAPI, PostgreSQL/pgvector, and Redis) via Docker Compose.",
-      "Reduced operational complexity and infrastructure footprint by unifying relational state and semantic indexing.",
-      "Isolated database and cache services inside an internal Docker bridge network with zero host-port exposure.",
-    ],
-    metrics: [
-      { label: "Deployment", value: "4-Service Docker" },
-      { label: "Data Layer", value: "ACID + pgvector" },
-      { label: "Caching", value: "Redis State" },
-    ],
-    stack: ["Docker", "Next.js", "Python FastAPI", "PostgreSQL", "pgvector", "Redis"],
-    repoUrl: "https://github.com/hanyMamdouh22",
-  },
-  {
-    id: "smartpdf-llm",
-    index: "03",
-    diagramId: "smartpdf",
-    filterGroup: "containers-ai",
-    category: "Private AI Infrastructure",
-    title: "SmartPDF — Self-Hosted Private LLM Stack",
-    summary:
-      "Offline, five-container inference architecture engineered to run document intelligence securely on constrained compute hardware.",
-    architectureDecision:
-      "Decoupled PDF parsing from the llama.cpp runtime and standardized on 4-bit quantized GGUF weights (Q4_K_M) over FP16, drastically reducing RAM overhead and isolating parser faults.",
-    outcomes: [
-      "Containerized five specialized services (extractor, backend, MongoDB, model manager, and llama.cpp) running a fine-tuned Qwen 2.5 7B model.",
-      "Enforced air-gapped container networking (internal: true) guaranteeing zero external data egress.",
-      "Applied container-level CPU/memory cgroup limits and bounded context windows for predictable host stability.",
-    ],
-    metrics: [
-      { label: "Architecture", value: "5-Service Compose" },
-      { label: "Model Runtime", value: "Qwen 2.5 Q4_K_M" },
-      { label: "Data Privacy", value: "100% Offline" },
-    ],
-    stack: ["Docker Compose", "llama.cpp", "Qwen 2.5 7B", "GGUF", "MongoDB", "Python"],
-    repoUrl: "https://github.com/hanyMamdouh22",
-  },
-  {
-    id: "novashell-ai",
-    index: "04",
-    diagramId: "novashell",
-    filterGroup: "linux",
-    category: "Linux Operations & Automation",
-    title: "NovaShell (v1.4.0) — Policy-Gated AI Linux CLI Copilot",
-    summary:
-      "Stateful terminal assistant and Debian-packaged CLI copilot accelerating Linux and cloud administration with deterministic safety middleware, secret redaction, and rollback.",
-    architectureDecision:
-      "Implemented a deterministic local policy and secret-redaction middleware (guard.py) outside the LLM instead of relying on prompt instructions—scrubbing API keys and blocking sensitive OS paths before context ingestion.",
-    outcomes: [
-      "Engineered deterministic command classification, human-in-the-loop approval gates, and transactional state rollback (rollback.py) with structured local audit logs.",
-      "Built regex-based Local Secret Redaction (AIza*, AKIA*, ghp_*, sk-*, private keys) and blocked direct reads on /etc/shadow, /etc/sudoers, SSH keys, and .env files.",
-      "Packaged as a cross-distro Debian release (novashell_1.4.0_all.deb) with modular plugins (--plan mode) and validated via a 36-test automated pytest suite.",
-    ],
-    metrics: [
-      { label: "Release", value: "v1.4.0 (.deb)" },
-      { label: "Data Guard", value: "Secret Redaction" },
-      { label: "Test Suite", value: "36 Pytest Cases" },
-    ],
-    stack: ["Python 3", "Linux / Bash", "Gemini API", "Safety Guard & Rollback", "Debian (.deb)", "Pytest"],
-    repoUrl: "https://github.com/hanyMamdouh10/novashell",
-  },
-  {
     id: "novatech-infra",
-    index: "05",
+    index: "01",
     diagramId: "novatech",
     filterGroup: "linux",
     category: "Enterprise Networking & Linux",
@@ -207,28 +111,52 @@ export const PROJECTS: ProjectItem[] = [
     repoUrl: "https://github.com/hanyMamdouh10/novatech-enterprise-infrastructure",
   },
   {
-    id: "vsphere8-private-cloud",
-    index: "06",
-    diagramId: "vsphere8",
-    filterGroup: "cloud",
-    category: "Private Cloud & Virtualization",
-    title: "NovaCorp — Enterprise Private Cloud (vSphere 8)",
+    id: "novashell-ai",
+    index: "02",
+    diagramId: "novashell",
+    filterGroup: "linux",
+    category: "Linux Operations & Automation",
+    title: "NovaShell (v1.4.0) — Policy-Gated AI Linux CLI Copilot",
     summary:
-      "Multi-phase private cloud capstone simulating an enterprise VMware vSphere 8 cluster with HA/DRS, IaC automation, and SIEM alerting.",
+      "Stateful terminal assistant and Debian-packaged CLI copilot accelerating Linux and cloud administration with deterministic safety middleware, secret redaction, and rollback.",
     architectureDecision:
-      "Segmented management, vMotion, storage (MTU 9000), and production VM traffic across dedicated VLANs with N+1 host redundancy to guarantee zero-downtime maintenance and failover.",
+      "Implemented a deterministic local policy and secret-redaction middleware (guard.py) outside the LLM instead of relying on prompt instructions—scrubbing API keys and blocking sensitive OS paths before context ingestion.",
     outcomes: [
-      "Architected N+1 ESXi cluster with vSphere HA, DRS load balancing, and dedicated vMotion/Storage VLANs.",
-      "Automated VM templating and provisioning pipelines using Packer, Terraform, and pyVmomi.",
-      "Integrated ESXi/vCenter Syslog forwarding into Wazuh for real-time security hardening and disaster recovery readiness.",
+      "Engineered deterministic command classification, human-in-the-loop approval gates, and transactional state rollback (rollback.py) with structured local audit logs.",
+      "Built regex-based Local Secret Redaction (AIza*, AKIA*, ghp_*, sk-*, private keys) and blocked direct reads on /etc/shadow, /etc/sudoers, SSH keys, and .env files.",
+      "Packaged as a cross-distro Debian release (novashell_1.4.0_all.deb) with modular plugins (--plan mode) and validated via a 36-test automated pytest suite.",
     ],
     metrics: [
-      { label: "Cluster", value: "N+1 HA & DRS" },
-      { label: "Automation", value: "Packer + Terraform" },
-      { label: "SIEM", value: "Wazuh Syslog" },
+      { label: "Release", value: "v1.4.0 (.deb)" },
+      { label: "Data Guard", value: "Secret Redaction" },
+      { label: "Test Suite", value: "36 Pytest Cases" },
     ],
-    stack: ["VMware vSphere 8", "ESXi / vCenter", "Terraform", "Packer", "pyVmomi", "Wazuh"],
-    repoUrl: "https://github.com/hanyMamdouh22/vsphere8-private-cloud",
+    stack: ["Python 3", "Linux / Bash", "Gemini API", "Safety Guard & Rollback", "Debian (.deb)", "Pytest"],
+    repoUrl: "https://github.com/hanyMamdouh10/novashell",
+  },
+  {
+    id: "smartpdf-ai",
+    index: "03",
+    diagramId: "smartpdf",
+    filterGroup: "containers-ai",
+    category: "Private AI Infrastructure · Graduation Capstone",
+    title: "SmartPDF — Air-Gapped Document Intelligence Stack",
+    summary:
+      "Graduation capstone (Team Lead & AI/Security Architect): offline, five-container document-processing platform combining Marker OCR, PHP/Laravel, MongoDB, and a fine-tuned Qwen 2.5 7B runtime on constrained hardware.",
+    architectureDecision:
+      "Decoupled Marker PDF extraction and PHP/Laravel API orchestration from the llama.cpp inference runtime, standardizing on 4-bit quantized GGUF weights (Q4_K_M) inside an internal-only Docker bridge to eliminate egress and isolate parser faults.",
+    outcomes: [
+      "Led end-to-end system architecture and security isolation across five Docker Compose services (Marker extractor, PHP/Laravel backend, MongoDB, model manager, and llama.cpp server).",
+      "Enforced air-gapped container networking (internal: true) with read-only root filesystems, guaranteeing zero external data leakage for sensitive documents.",
+      "Applied container-level CPU/memory cgroup caps and bounded 4K context windows for predictable host stability under concurrent summarization workloads.",
+    ],
+    metrics: [
+      { label: "Architecture", value: "5-Service Compose" },
+      { label: "Model Runtime", value: "Qwen 2.5 Q4_K_M" },
+      { label: "Data Privacy", value: "100% Air-Gapped" },
+    ],
+    stack: ["Docker Compose", "llama.cpp", "Fine-Tuned Qwen 2.5 7B", "Marker OCR", "PHP / Laravel", "MongoDB"],
+    repoUrl: "https://github.com/hanyMamdouh10",
   },
 ];
 

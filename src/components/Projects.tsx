@@ -77,7 +77,7 @@ export function Projects() {
             </div>
 
             <div className="inline-flex shrink-0 flex-wrap gap-1 rounded-xl border border-[var(--border)] bg-[var(--bg-card)] p-1">
-              {FILTERS.map((f) => (
+              {FILTERS.filter((f) => f.id === "all" || PROJECTS.some((p) => p.filterGroup === f.id)).map((f) => (
                 <button
                   key={f.id}
                   type="button"
