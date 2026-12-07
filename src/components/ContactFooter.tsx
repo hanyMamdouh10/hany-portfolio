@@ -34,7 +34,7 @@ export function ContactFooter() {
               Let&apos;s build reliable cloud infrastructure together.
             </h2>
             <p className="mt-4 max-w-lg text-sm leading-relaxed text-zinc-400">
-              {PROFILE.location} · Open to Cloud Solutions Architect, Cloud Engineer, and Cloud
+              {PROFILE.location} · Open to Cloud & Infrastructure Engineer, Associate Solutions Architect, and DevSecOps
               Infrastructure roles.
             </p>
           </div>

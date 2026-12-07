@@ -34,7 +34,7 @@ export default function OpenGraphImage() {
               borderRadius: 999,
             }}
           >
-            Cloud Solutions Architect
+            Cloud & Infrastructure Engineer
           </div>
         </div>
 

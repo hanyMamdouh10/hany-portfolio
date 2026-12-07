@@ -42,7 +42,7 @@ export interface CredentialItem {
 
 export const PROFILE = {
   name: "Hany Mamdouh",
-  title: "Cloud Solutions Architect",
+  title: "Cloud & Infrastructure Engineer",
   location: "Cairo, Egypt (Remote, Hybrid & On-Site)",
   email: "hanymmdouh55@gmail.com",
   github: "https://github.com/hanyMamdouh10",
@@ -254,7 +254,7 @@ export const CREDENTIALS: CredentialItem[] = [
   {
     id: "nti-cloud",
     category: "National Track",
-    title: "Digital Egypt Youth — Cloud Solutions Architecture & Network Security Tracks",
+    title: "Digital Egypt Youth — Cloud & Infrastructure Engineerure & Network Security Tracks",
     organization: "National Telecommunication Institute (NTI)",
     status: "Completed",
     details:

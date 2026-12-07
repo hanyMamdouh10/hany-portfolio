@@ -20,9 +20,9 @@ const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Hany Mamdouh — Cloud Solutions Architect",
+  title: "Hany Mamdouh — Cloud & Infrastructure Engineer",
   description:
-    "Cloud Solutions Architect designing scalable AWS infrastructures, enterprise Linux automation, containerized RAG pipelines, and air-gapped private AI stacks.",
+    "Cloud & Infrastructure Engineer designing scalable AWS infrastructures, enterprise Linux automation, containerized RAG pipelines, and air-gapped private AI stacks.",
 };
 
 export default function RootLayout({

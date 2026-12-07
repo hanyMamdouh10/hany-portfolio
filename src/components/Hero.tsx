@@ -39,7 +39,7 @@ export function Hero() {
 
             <p className="mt-6 max-w-2xl text-base leading-[1.75] text-zinc-300/85 sm:text-[17.5px]">
               I&apos;m <strong className="font-medium text-[#f3f2ee]">{PROFILE.name}</strong>, a{" "}
-              <strong className="font-medium text-[#f3f2ee]">Cloud Solutions Architect</strong>{" "}
+              <strong className="font-medium text-[#f3f2ee]">Cloud & Infrastructure Engineer</strong>{" "}
               focused on <span className="text-zinc-100">AWS</span> and{" "}
               <span className="text-zinc-100">Huawei Cloud</span> architectures,{" "}
               <span className="text-zinc-100">VMware vSphere</span> virtualization,{" "}
@@ -95,7 +95,7 @@ export function Hero() {
               <div className="relative aspect-[4/4.15] w-full overflow-hidden bg-[#14171d]">
                 <Image
                   src="/hany.jpeg"
-                  alt="Hany Mamdouh — Cloud Solutions Architect"
+                  alt="Hany Mamdouh — Cloud & Infrastructure Engineer"
                   fill
                   priority
                   unoptimized
