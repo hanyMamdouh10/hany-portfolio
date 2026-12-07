@@ -225,14 +225,81 @@ export function ArchitectureDiagram({ diagramId }: Props) {
       )}
 
       {diagramId === "novatech" && (
-        <div className="flex flex-col items-center justify-center rounded-lg border border-zinc-800/80 bg-[#050608] p-3">
-          <img
-            src="/diagrams/novatech-architecture-v1.png"
-            alt="NovaTech Enterprise Infrastructure v1.0.0 Architecture"
-            className="max-h-[540px] w-auto rounded object-contain"
-            loading="lazy"
-          />
-        </div>
+        <svg viewBox="0 0 600 320" className="h-auto w-full" role="img" aria-label="NovaTech Enterprise Infrastructure v1.0.0 Topology">
+          <defs>
+            <marker id="arr-nt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill={accent} />
+            </marker>
+            <marker id="arr-nt-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill={safe} />
+            </marker>
+          </defs>
+
+          {/* Column 1: Segmented Subnets (10.10.0.0/16) */}
+          <rect x="18" y="24" width="130" height="58" rx="8" fill={boxBg} stroke={accent} strokeWidth="1.2" />
+          <text x="83" y="48" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">HR · VLAN 10</text>
+          <text x="83" y="65" textAnchor="middle" fill={textMuted} fontSize="8.5" fontFamily="monospace">10.10.10.50 (hr_user1)</text>
+
+          <line x1="83" y1="84" x2="83" y2="112" stroke="#f43f5e" strokeWidth="1.2" strokeDasharray="3 3" />
+          <text x="83" y="101" textAnchor="middle" fill="#f43f5e" fontSize="8" fontFamily="monospace" fontWeight="700">100% DROP</text>
+
+          <rect x="18" y="114" width="130" height="58" rx="8" fill={boxBg} stroke={accent} strokeWidth="1.2" />
+          <text x="83" y="138" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">Finance · VLAN 20</text>
+          <text x="83" y="155" textAnchor="middle" fill={textMuted} fontSize="8.5" fontFamily="monospace">10.10.20.50 (fin_user1)</text>
+
+          <rect x="18" y="214" width="130" height="64" rx="8" fill={boxBg} stroke={indigo} strokeWidth="1.2" />
+          <text x="83" y="240" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">Ubuntu KVM Host</text>
+          <text x="83" y="257" textAnchor="middle" fill={textMuted} fontSize="8.5" fontFamily="monospace">10.10.40.1 · SSH ed25519</text>
+
+          {/* Column 2: Kernel Routing & Zero-Trust Gate */}
+          <rect x="184" y="62" width="132" height="72" rx="8" fill={boxBg} stroke={stroke} strokeWidth="1.2" />
+          <text x="250" y="82" textAnchor="middle" fill={accent} fontSize="8.5" fontFamily="monospace" fontWeight="600">KERNEL ROUTER</text>
+          <text x="250" y="99" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">nt-router Netns</text>
+          <text x="250" y="116" textAnchor="middle" fill={textMuted} fontSize="8.5" fontFamily="monospace">iptables FORWARD DROP</text>
+
+          <rect x="184" y="174" width="132" height="84" rx="10" fill={boxBg} stroke={safe} strokeWidth="1.6" />
+          <text x="250" y="197" textAnchor="middle" fill={safe} fontSize="8.5" fontFamily="monospace" fontWeight="700">PERIMETER GATE</text>
+          <text x="250" y="215" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">firewalld + SELinux</text>
+          <text x="250" y="232" textAnchor="middle" fill={textMuted} fontSize="8.5" fontFamily="monospace">6 Rich Rules · Enforcing</text>
+          <text x="250" y="246" textAnchor="middle" fill={textMuted} fontSize="8" fontFamily="monospace">auditd · PAM faillock</text>
+
+          {/* Column 3: RHEL 10 Core Server (nt-core-01) */}
+          <rect x="352" y="18" width="232" height="284" rx="10" fill="none" stroke={stroke} strokeDasharray="4 3" />
+          <text x="468" y="35" textAnchor="middle" fill={accent} fontSize="8.5" fontFamily="monospace" fontWeight="600">RHEL 10 // nt-core-01 (10.10.40.10)</text>
+
+          <rect x="364" y="48" width="100" height="58" rx="7" fill={boxBg} stroke={stroke} strokeWidth="1.2" />
+          <text x="414" y="72" textAnchor="middle" fill={textMain} fontSize="10" fontWeight="600">BIND &amp; Kea</text>
+          <text x="414" y="89" textAnchor="middle" fill={textMuted} fontSize="8" fontFamily="monospace">DNS :53 · DHCP :67</text>
+
+          <rect x="472" y="48" width="100" height="58" rx="7" fill={boxBg} stroke={stroke} strokeWidth="1.2" />
+          <text x="522" y="72" textAnchor="middle" fill={textMain} fontSize="10" fontWeight="600">Nginx HTTPS</text>
+          <text x="522" y="89" textAnchor="middle" fill={textMuted} fontSize="8" fontFamily="monospace">ECDSA P-256 :443</text>
+
+          <rect x="364" y="120" width="208" height="62" rx="7" fill={boxBg} stroke={stroke} strokeWidth="1.2" />
+          <text x="468" y="145" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">Role-Isolated File Services</text>
+          <text x="468" y="163" textAnchor="middle" fill={textMuted} fontSize="8.5" fontFamily="monospace">Samba [HR] [Finance] [Shared] + NFSv4</text>
+
+          <rect x="364" y="206" width="104" height="82" rx="7" fill={boxBg} stroke={indigo} strokeWidth="1.2" />
+          <text x="416" y="225" textAnchor="middle" fill={indigo} fontSize="8" fontFamily="monospace" fontWeight="600">vg_novatech</text>
+          <text x="416" y="242" textAnchor="middle" fill={textMain} fontSize="10" fontWeight="600">LVM / XFS</text>
+          <text x="416" y="258" textAnchor="middle" fill={textMuted} fontSize="8" fontFamily="monospace">lv_hr · lv_finance</text>
+          <text x="416" y="272" textAnchor="middle" fill={textMuted} fontSize="8" fontFamily="monospace">lv_shared (UUID)</text>
+
+          <rect x="476" y="206" width="96" height="82" rx="7" fill={boxBg} stroke={safe} strokeWidth="1.2" />
+          <text x="524" y="225" textAnchor="middle" fill={safe} fontSize="8" fontFamily="monospace" fontWeight="700">12/12 AUDIT</text>
+          <text x="524" y="242" textAnchor="middle" fill={textMain} fontSize="10" fontWeight="600">systemd 2m</text>
+          <text x="524" y="258" textAnchor="middle" fill={textMuted} fontSize="8" fontFamily="monospace">sysstat (sar)</text>
+          <text x="524" y="272" textAnchor="middle" fill={textMuted} fontSize="8" fontFamily="monospace">/status.html</text>
+
+          {/* Animated Flow Connectors */}
+          <path d="M 148 53 L 166 53 L 166 86 L 182 86" fill="none" stroke={accent} strokeWidth="1.5" className="animate-flow" markerEnd="url(#arr-nt)" />
+          <path d="M 148 143 L 166 143 L 166 112 L 182 112" fill="none" stroke={accent} strokeWidth="1.5" className="animate-flow" markerEnd="url(#arr-nt)" />
+          <line x1="250" y1="134" x2="250" y2="172" stroke={accent} strokeWidth="1.5" className="animate-flow" markerEnd="url(#arr-nt)" />
+          <path d="M 148 246 L 166 246 L 166 232 L 182 232" fill="none" stroke={indigo} strokeWidth="1.4" className="animate-flow" markerEnd="url(#arr-nt)" />
+          <path d="M 316 216 L 336 216 L 336 151 L 362 151" fill="none" stroke={safe} strokeWidth="1.6" className="animate-flow" markerEnd="url(#arr-nt-g)" />
+          <line x1="416" y1="182" x2="416" y2="204" stroke={indigo} strokeWidth="1.2" strokeDasharray="3 2" />
+          <line x1="524" y1="182" x2="524" y2="204" stroke={safe} strokeWidth="1.2" strokeDasharray="3 2" />
+        </svg>
       )}
     </div>
   );
