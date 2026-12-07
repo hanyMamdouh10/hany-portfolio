@@ -58,7 +58,7 @@ export function Projects() {
 
   return (
     <section id="projects" className="border-b border-[var(--border)] py-20 sm:py-24">
-      <div className="mx-auto max-w-[1440px] px-6 sm:px-10 lg:px-14">
+      <div className="mx-auto max-w-[1360px] px-6 sm:px-10 lg:px-14">
         <Reveal>
           <div className="mb-10 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <div className="max-w-xl">

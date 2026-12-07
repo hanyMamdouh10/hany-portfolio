@@ -4,7 +4,7 @@ import { Reveal } from "@/components/Reveal";
 export function Credentials() {
   return (
     <section id="credentials" className="border-b border-[var(--border)] py-20 sm:py-24">
-      <Reveal className="mx-auto max-w-[1440px] px-6 sm:px-10 lg:px-14">
+      <Reveal className="mx-auto max-w-[1360px] px-6 sm:px-10 lg:px-14">
         <div className="mb-10 max-w-2xl">
           <p className="font-mono-tech text-xs font-medium tracking-wider text-blue-400">
             EDUCATION &amp; TRAINING
