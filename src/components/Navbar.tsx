@@ -15,13 +15,10 @@ const LINKS = [
 export function Navbar() {
   const [open, setOpen] = useState(false);
   const [activeId, setActiveId] = useState<string>("");
-  const [progress, setProgress] = useState(0);
-
+  
   useEffect(() => {
     const onScroll = () => {
       const doc = document.documentElement;
-      const max = doc.scrollHeight - doc.clientHeight;
-      setProgress(max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0);
 
       if (window.innerHeight + window.scrollY >= doc.scrollHeight - 40) {
         setActiveId("contact");
@@ -45,7 +42,7 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[var(--border)] bg-[var(--bg-page)]/80 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-[var(--border)] bg-[#111317]/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-[1360px] items-center justify-between px-6 sm:px-10 lg:px-14">
         <a href="#top" className="flex items-center gap-2.5">
           <span className="flex h-7 w-7 items-center justify-center rounded-md border border-blue-500/40 bg-blue-500/10 font-mono-tech text-xs font-semibold text-blue-400">
@@ -97,15 +94,8 @@ export function Navbar() {
         </div>
       </div>
 
-      <div className="h-[2px] w-full bg-transparent">
-        <div
-          className="h-full bg-gradient-to-r from-blue-500 via-sky-400 to-emerald-400 transition-[width] duration-150"
-          style={{ width: `${progress}%` }}
-        />
-      </div>
-
       {open && (
-        <div className="border-t border-[var(--border)] bg-[var(--bg-page)] px-4 py-4 md:hidden">
+        <div className="border-t border-[var(--border)] bg-[#111317] px-4 py-4 md:hidden">
           <nav className="flex flex-col gap-2">
             {LINKS.map((link) => (
               <a

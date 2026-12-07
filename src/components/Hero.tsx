@@ -33,7 +33,7 @@ export function Hero() {
             </div>
 
             <h1 className="mt-6 text-4xl font-semibold tracking-[-0.03em] text-[#f3f2ee] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08]">
-              Designing resilient cloud &amp; enterprise infrastructure—
+              Designing resilient cloud &amp; enterprise infrastructure,
               <span className="text-sky-300/90">hardened from day one.</span>
             </h1>
 
