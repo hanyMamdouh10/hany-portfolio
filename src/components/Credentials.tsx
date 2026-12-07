@@ -1,0 +1,45 @@
+import { CREDENTIALS } from "@/data/portfolio";
+import { Reveal } from "@/components/Reveal";
+
+export function Credentials() {
+  return (
+    <section id="credentials" className="border-b border-[var(--border)] py-20 sm:py-24">
+      <Reveal className="mx-auto max-w-6xl px-4 sm:px-6">
+        <div className="mb-10 max-w-2xl">
+          <p className="font-mono-tech text-xs font-medium tracking-wider text-blue-400">
+            EDUCATION &amp; TRAINING
+          </p>
+          <h2 className="mt-2.5 text-2xl font-semibold tracking-[-0.025em] text-zinc-50 sm:text-3xl">
+            Cloud tracks, certifications &amp; academic foundation.
+          </h2>
+        </div>
+
+        <div className="card-elevated divide-y divide-[var(--border)] overflow-hidden rounded-2xl border border-[var(--border)]">
+          {CREDENTIALS.map((item) => (
+            <div
+              key={item.id}
+              className="grid gap-2 px-5 py-5 transition-colors hover:bg-white/[0.02] sm:px-6 md:grid-cols-12 md:items-center md:gap-4"
+            >
+              <div className="md:col-span-2">
+                <span className="font-mono-tech text-xs text-blue-400">{item.category}</span>
+              </div>
+              <div className="md:col-span-4">
+                <h3 className="text-sm font-semibold text-zinc-100">{item.title}</h3>
+                <p className="mt-0.5 text-xs text-zinc-500">{item.organization}</p>
+              </div>
+              <div className="md:col-span-4">
+                <p className="text-xs leading-relaxed text-zinc-400">{item.details}</p>
+              </div>
+              <div className="md:col-span-2 md:text-right">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-2.5 py-0.5 font-mono-tech text-[11px] text-emerald-400">
+                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                  {item.status}
+                </span>
+              </div>
+            </div>
+          ))}
+        </div>
+      </Reveal>
+    </section>
+  );
+}

@@ -20,7 +20,6 @@ import {
 
 const FILTERS: { id: ProjectFilter; label: string }[] = [
   { id: "all", label: "All Systems (6)" },
-  { id: "cloud", label: "AWS Cloud" },
   { id: "containers-ai", label: "Containers & AI" },
   { id: "linux", label: "Linux Ops" },
 ];

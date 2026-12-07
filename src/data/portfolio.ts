@@ -1,5 +1,5 @@
-export type DiagramId = "aws-vpc" | "novashell" | "teachflow" | "smartpdf" | "novatech" | "vsphere8";
-export type ProjectFilter = "all" | "cloud" | "containers-ai" | "linux";
+export type DiagramId = "novatech" | "novashell" | "smartpdf";
+export type ProjectFilter = "all" | "linux" | "containers-ai";
 
 export interface PillarItem {
   id: "availability" | "cost" | "linux" | "security";
@@ -45,7 +45,7 @@ export const PROFILE = {
   title: "Cloud Solutions Architect",
   location: "Cairo, Egypt (Remote, Hybrid & On-Site)",
   email: "hanymmdouh55@gmail.com",
-  github: "https://github.com/hanyMamdouh22",
+  github: "https://github.com/hanyMamdouh10",
   linkedin: "https://www.linkedin.com/in/hany-mamdouh-3251872b7",
   cvPath: "/Hany-Mamdouh-CV.pdf",
 };
@@ -54,34 +54,34 @@ export const ARCHITECTURE_PILLARS: PillarItem[] = [
   {
     id: "availability",
     number: "01",
-    title: "High Availability & VPC",
+    title: "Network Segmentation & HA",
     description:
-      "Fault-tolerant Multi-AZ AWS topologies with strict subnet isolation, load balancing, and zero single points of failure.",
-    deliverable: "Multi-AZ VPC · ALB · ASG · RDS",
+      "Fault-tolerant VPC and VLAN topologies with strict subnet isolation, stateful routing controls, and zero single points of failure.",
+    deliverable: "Multi-AZ VPC · Subnets · Routing",
   },
   {
     id: "cost",
     number: "02",
     title: "Pragmatic Trade-offs",
     description:
-      "Right-sizing architecture to actual workload demands—avoiding unnecessary cluster overhead while keeping spend predictable.",
-    deliverable: "Right-Sizing · Managed Services",
+      "Right-sizing compute, storage, and runtimes to workload demands—eliminating unnecessary cluster overhead while keeping spend predictable.",
+    deliverable: "Right-Sizing · Managed & Lean Stacks",
   },
   {
     id: "linux",
     number: "03",
     title: "Linux & Automation",
     description:
-      "Repeatable infrastructure across RHEL and Ubuntu using Docker Compose, Python, FastAPI, Bash, and automated tests.",
-    deliverable: "RHEL 10 · Docker · Python",
+      "Repeatable infrastructure across RHEL 10 and Ubuntu using KVM, Docker Compose, Python, Bash, systemd timers, and automated verification.",
+    deliverable: "RHEL 10 · KVM · Docker · Python",
   },
   {
     id: "security",
     number: "04",
     title: "Security-by-Design",
     description:
-      "Applying hands-on Web, API, and AI security testing directly to cloud design—closing IAM and network gaps pre-deploy.",
-    deliverable: "Least-Privilege IAM · IMDSv2",
+      "Applying hands-on Web, API, and AI security testing directly to architecture—enforcing SELinux, least-privilege IAM, and zero-trust boundaries.",
+    deliverable: "Zero-Trust · SELinux · IAM",
   },
 ];
 
@@ -94,12 +94,12 @@ export const PROJECTS: ProjectItem[] = [
     category: "Enterprise Networking & Linux",
     title: "NovaTech Solutions — Enterprise Infrastructure (v1.0.0)",
     summary:
-      "Production-hardened 6-module enterprise infrastructure on RHEL 10 (KVM/libvirt), integrating VLAN segmentation, core network services, zero-trust defense-in-depth, and automated systemd observability.",
+      "Production-hardened 6-module enterprise infrastructure on RHEL 10 (KVM/libvirt), applying cloud-grade subnet segmentation, stateful perimeter controls, core network services, and automated systemd observability.",
     architectureDecision:
       "Architected a segmented 10.10.0.0/16 network and consolidated core enterprise services onto a hardened RHEL 10 KVM node (nt-core-01), enforcing kernel-level iptables isolation, firewalld source-restricted Rich Rules, SELinux domain boundaries, and ECDSA P-256 TLS.",
     outcomes: [
       "Segmented HR (10.10.10.0/24), Finance (10.10.20.0/24), and Core Server (10.10.40.0/24) subnets via Linux namespaces and iptables FORWARD DROP (100% lateral packet drop verified via tcpdump).",
-      "Provisioned LVM/XFS departmental storage (vg_novatech) alongside authoritative BIND DNS, ISC Kea DHCPv4, Nginx HTTPS portal (ECDSA P-256), and role-isolated Samba SMB2+/NFSv4 shares.",
+      "Provisioned LVM/XFS departmental block storage (vg_novatech) alongside authoritative BIND DNS, ISC Kea DHCPv4, Nginx HTTPS portal (ECDSA P-256), and role-isolated Samba SMB2+/NFSv4 shares.",
       "Enforced SELinux Enforcing domain isolation, PAM faillock, kernel auditd watches, and a 2-minute systemd health/alerting pipeline validated via a 12/12 end-to-end audit suite.",
     ],
     metrics: [
@@ -142,11 +142,11 @@ export const PROJECTS: ProjectItem[] = [
     category: "Private AI Infrastructure · Graduation Capstone",
     title: "SmartPDF — Air-Gapped Document Intelligence Stack",
     summary:
-      "Graduation capstone (Team Lead & AI/Security Architect): offline, five-container document-processing platform combining Marker OCR, PHP/Laravel, MongoDB, and a fine-tuned Qwen 2.5 7B runtime on constrained hardware.",
+      "Graduation capstone (Team Lead & AI/Security Architect): offline, five-container document-processing platform combining Marker OCR, PHP/Laravel, MongoDB, Nginx, and a fine-tuned Qwen 2.5 7B runtime on constrained hardware.",
     architectureDecision:
       "Decoupled Marker PDF extraction and PHP/Laravel API orchestration from the llama.cpp inference runtime, standardizing on 4-bit quantized GGUF weights (Q4_K_M) inside an internal-only Docker bridge to eliminate egress and isolate parser faults.",
     outcomes: [
-      "Led end-to-end system architecture and security isolation across five Docker Compose services (Marker extractor, PHP/Laravel backend, MongoDB, model manager, and llama.cpp server).",
+      "Led end-to-end system architecture and security isolation across five Docker Compose services (Marker extractor, PHP/Laravel backend, MongoDB, Nginx gateway, and llama.cpp server).",
       "Enforced air-gapped container networking (internal: true) with read-only root filesystems, guaranteeing zero external data leakage for sensitive documents.",
       "Applied container-level CPU/memory cgroup caps and bounded 4K context windows for predictable host stability under concurrent summarization workloads.",
     ],
@@ -163,32 +163,32 @@ export const PROJECTS: ProjectItem[] = [
 export const SKILL_GROUPS: SkillGroup[] = [
   {
     id: "cloud",
-    title: "Cloud & Networking",
-    subtitle: "Core infrastructure design, routing, and managed AWS/Azure services.",
+    title: "Cloud & Virtualization Architecture",
+    subtitle: "AWS core infrastructure, enterprise virtualization, and hybrid network design.",
     skills: [
       "AWS VPC & Subnets",
       "EC2 & Auto Scaling",
       "Multi-AZ RDS & S3",
-      "ALB & Routing",
-      "IAM Policies & Roles",
+      "ALB & Route 53",
+      "IAM Policies & SCPs",
       "CloudWatch & VPC Endpoints",
-      "Azure VMs",
-      "Cloudflare Tunnels",
+      "VMware vSphere 8 (HA/DRS)",
+      "KVM / libvirt",
     ],
   },
   {
     id: "linux",
-    title: "Linux, Containers & DevOps",
-    subtitle: "Enterprise systems administration, containerization, and scripting.",
+    title: "Enterprise Linux & Automation",
+    subtitle: "Systems administration, storage management, containers, and scripting.",
     skills: [
       "RHEL 10 Administration",
       "Ubuntu Server",
-      "Docker & Docker Compose",
-      "Bash & Shell Scripting",
-      "Python & FastAPI",
+      "LVM & XFS Storage",
+      "BIND DNS & Kea DHCP",
+      "Docker & Podman",
+      "Python & Bash Automation",
+      "Systemd & Observability",
       "Automated Testing (Pytest)",
-      "SSH Hardening & Firewalld",
-      "Git & Linux CLI",
     ],
   },
   {
@@ -203,22 +203,22 @@ export const SKILL_GROUPS: SkillGroup[] = [
       "MongoDB",
       "RAG Pipelines",
       "Gemini API & MCP",
-      "Next.js & React",
+      "Next.js & FastAPI",
     ],
   },
   {
     id: "security",
     title: "Cybersecurity & Hardening",
-    subtitle: "Applied offensive & defensive security skills embedded in cloud design.",
+    subtitle: "Applied offensive & defensive security embedded in infrastructure design.",
     skills: [
+      "Zero-Trust Segmentation",
+      "SELinux & Kernel Auditd",
+      "iptables & Firewalld",
       "Cloud Threat Modeling",
-      "Zero-Trust Isolation",
       "Web & API Pentesting",
       "OWASP Top 10 / IDOR / SSRF",
-      "LLM & AI Security",
+      "LLM & AI Guardrails",
       "Burp Suite Professional",
-      "JWT & OAuth Security",
-      "Attack Surface Recon",
     ],
   },
 ];
@@ -226,18 +226,18 @@ export const SKILL_GROUPS: SkillGroup[] = [
 export const CREDENTIALS: CredentialItem[] = [
   {
     id: "nti-cloud",
-    category: "Cloud Track",
-    title: "Digital Egypt Youth — Cloud Solutions Architecture Track",
+    category: "Cloud & Security",
+    title: "Digital Egypt Youth — Cloud Solutions Architecture & Network Security Tracks",
     organization: "National Telecommunication Institute (NTI)",
-    status: "Active",
-    details: "Intensive hands-on program focused on enterprise cloud design, deployment, and production readiness.",
+    status: "Completed",
+    details: "Hands-on training in enterprise cloud architecture, VMware vSphere 8 virtualization, and perimeter security.",
   },
   {
-    id: "aws-academy",
-    category: "AWS Training",
-    title: "AWS Academy Cloud Foundations & Cloud Security Foundations",
-    organization: "AWS Academy · AWS Skill Builder",
-    status: "Completed",
+    id: "aws-saa",
+    category: "AWS Architecture",
+    title: "AWS Certified Solutions Architect – Associate (SAA-C03) Prep & AWS Academy",
+    organization: "AWS Academy · Cloud & Security Foundations",
+    status: "In Progress",
     details: "Practical labs across Multi-AZ VPC networking, Auto Scaling, RDS, IAM governance, S3, and CloudWatch.",
   },
   {
@@ -246,7 +246,7 @@ export const CREDENTIALS: CredentialItem[] = [
     title: "Red Hat System Administration I & II (RH124 / RH134 — RHEL 10)",
     organization: "Red Hat Academy · RHCSA (EX200) Preparation",
     status: "In Progress",
-    details: "Enterprise Linux networking, storage, DNF repositories, process control, SSH hardening, and user governance.",
+    details: "Enterprise Linux networking, LVM storage, SELinux, firewalld Rich Rules, systemd, and SSH hardening.",
   },
   {
     id: "bsc-cs",
@@ -258,10 +258,10 @@ export const CREDENTIALS: CredentialItem[] = [
   },
   {
     id: "security-skill",
-    category: "Security",
+    category: "Offensive Security",
     title: "Offensive Agent AI · Top 10% TryHackMe · PortSwigger Labs",
-    organization: "Continuous Security & AI Red-Teaming Practice",
+    organization: "Continuous Web, API & AI Security Practice",
     status: "Active",
-    details: "Practical Web, API, and LLM security testing applied directly to hardening cloud architectures.",
+    details: "Practical vulnerability research and LLM red-teaming applied directly to hardening cloud architectures.",
   },
 ];
