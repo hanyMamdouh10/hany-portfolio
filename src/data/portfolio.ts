@@ -155,8 +155,8 @@ export const PROJECTS: ProjectItem[] = [
       { label: "Model Runtime", value: "Qwen 2.5 Q4_K_M" },
       { label: "Data Privacy", value: "100% Air-Gapped" },
     ],
-    stack: ["Docker Compose", "llama.cpp", "Fine-Tuned Qwen 2.5 7B", "Marker OCR", "PHP / Laravel", "MongoDB"],
-    repoUrl: "https://github.com/hanyMamdouh10",
+    stack: ["Docker Compose", "Nginx", "llama.cpp", "Fine-Tuned Qwen 2.5 7B", "Marker OCR", "PHP / Laravel", "MongoDB"],
+    repoUrl: "https://github.com/hanyMamdouh10/Final-Project",
   },
 ];
 
