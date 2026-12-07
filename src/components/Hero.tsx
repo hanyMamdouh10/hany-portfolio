@@ -23,27 +23,28 @@ export function Hero() {
       <div className="pointer-events-none absolute inset-0 hero-dots" />
       <div className="pointer-events-none absolute inset-0 hero-glow" />
 
-      <div className="relative mx-auto max-w-6xl px-4 pt-10 pb-10 sm:px-6 sm:pt-12 sm:pb-12">
+      <div className="relative mx-auto max-w-[1440px] px-6 pt-10 pb-12 sm:px-10 sm:pt-14 sm:pb-14 lg:px-14">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-8">
             <div className="mb-5 inline-flex items-center gap-2.5 rounded-full border border-zinc-800/90 bg-zinc-900/80 px-3.5 py-1.5 text-xs text-zinc-300 backdrop-blur-sm">
               <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>Available for Cloud Solutions &amp; Infrastructure Roles</span>
+              <span>Available for Cloud Solutions Architect &amp; Infrastructure Roles</span>
             </div>
 
-            <h1 className="text-4xl font-semibold tracking-[-0.035em] text-zinc-50 sm:text-5xl lg:text-[3.45rem] lg:leading-[1.06]">
-              Architecting scalable,
+            <h1 className="text-4xl font-semibold tracking-[-0.035em] text-zinc-50 sm:text-5xl lg:text-[3.65rem] lg:leading-[1.06]">
+              Architecting resilient,
               <br />
               <span className="bg-gradient-to-r from-blue-400 via-sky-300 to-emerald-400 bg-clip-text text-transparent">
-                resilient cloud systems.
+                multi-cloud &amp; zero-trust systems.
               </span>
             </h1>
 
-            <p className="mt-5 max-w-xl text-[15.5px] leading-relaxed text-zinc-400 sm:text-[17px]">
+            <p className="mt-5 max-w-2xl text-[15.5px] leading-relaxed text-zinc-400 sm:text-[17.5px]">
               I&apos;m <strong className="font-medium text-zinc-100">{PROFILE.name}</strong>, a{" "}
-              <strong className="font-medium text-zinc-100">Cloud Solutions Architect</strong> focused
-              on high-availability AWS infrastructure, enterprise Linux operations, and containerized
-              AI deployments — backed by hands-on cybersecurity engineering to build systems secure
+              <strong className="font-medium text-zinc-100">Cloud Solutions Architect</strong>{" "}
+              specializing in AWS &amp; Huawei Cloud architecture, VMware vSphere virtualization, Red
+              Hat Enterprise Linux, and OpenShift/Kubernetes orchestration — backed by hands-on
+              penetration testing and cloud security engineering to build production systems hardened
               from day one.
             </p>
 
@@ -67,7 +68,7 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="mx-auto w-full max-w-[270px] lg:col-span-4 lg:ml-auto lg:max-w-[295px]">
+          <div className="mx-auto w-full max-w-[290px] lg:col-span-4 lg:ml-auto lg:max-w-[330px]">
             <div className="card-elevated overflow-hidden rounded-2xl border border-[var(--border)] shadow-2xl shadow-blue-950/20 transition-colors hover:border-blue-500/40">
               <div className="relative aspect-[4/4.1] w-full overflow-hidden bg-zinc-950">
                 <Image
@@ -76,7 +77,7 @@ export function Hero() {
                   fill
                   priority
                   unoptimized
-                  sizes="(max-width: 1024px) 270px, 295px"
+                  sizes="(max-width: 1024px) 290px, 330px"
                   className="object-cover object-top"
                 />
                 <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#0e1015] to-transparent" />
@@ -134,12 +135,12 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="mt-10 grid grid-cols-2 divide-y divide-[var(--border)] border-t border-[var(--border)] pt-2 sm:grid-cols-4 sm:divide-x sm:divide-y-0">
+        <div className="mt-12 grid grid-cols-1 divide-y divide-[var(--border)] border-t border-[var(--border)] pt-2 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-y-0">
           {[
-            { label: "Cloud Architecture", value: "AWS Multi-AZ & VPC" },
-            { label: "Systems & Containers", value: "RHEL, Ubuntu & Docker" },
-            { label: "AI Infrastructure", value: "Self-Hosted LLMs & RAG" },
-            { label: "Cloud Security", value: "Zero-Trust, IAM & AppSec" },
+            { label: "Multi-Cloud Architecture", value: "AWS (SAA & Security) · Huawei Cloud" },
+            { label: "Virtualization & Linux", value: "VMware vSphere 8 · RHEL 10 (RH124/134)" },
+            { label: "Containers & Orchestration", value: "OpenShift · Kubernetes · Docker" },
+            { label: "Offensive & Cloud Security", value: "Zero-Trust IAM · Web/API & AI Pentest" },
           ].map((item) => (
             <div key={item.label} className="px-4 py-3.5 first:pl-0 last:pr-0 sm:px-6">
               <p className="text-[11px] text-zinc-500">{item.label}</p>

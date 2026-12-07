@@ -24,7 +24,7 @@ export function ContactFooter() {
         style={{ background: "rgba(59, 130, 246, 0.12)" }}
       />
 
-      <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
+      <div className="relative mx-auto max-w-[1440px] px-6 sm:px-10 lg:px-14">
         <div className="grid gap-10 pb-16 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <p className="font-mono-tech text-xs font-medium tracking-wider text-blue-400">

@@ -13,7 +13,7 @@ const PILLAR_ICONS: Record<PillarItem["id"], typeof Network> = {
 export function ArchitecturePillars() {
   return (
     <section id="approach" className="border-b border-[var(--border)] py-20 sm:py-24">
-      <Reveal className="mx-auto max-w-6xl px-4 sm:px-6">
+      <Reveal className="mx-auto max-w-[1440px] px-6 sm:px-10 lg:px-14">
         <div className="mb-12 max-w-2xl">
           <p className="font-mono-tech text-xs font-medium tracking-wider text-blue-400">
             ARCHITECTURE APPROACH
