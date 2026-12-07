@@ -153,7 +153,7 @@ export function Hero() {
           {[
             {
               label: "Multi-Cloud Architecture",
-              value: "AWS (SAA Track · In Progress) · Huawei Cloud",
+              value: "AWS & Huawei Cloud (In Progress)",
             },
             {
               label: "Virtualization & Linux",
