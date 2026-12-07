@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 
 const FILTERS: { id: ProjectFilter; label: string }[] = [
-  { id: "all", label: "All Systems (6)" },
+  { id: "all", label: "All Systems ({PROJECTS.length})" },
   { id: "containers-ai", label: "Containers & AI" },
   { id: "linux", label: "Linux Ops" },
 ];
@@ -70,8 +70,7 @@ export function Projects() {
                 <span className="whitespace-nowrap">trade-offs</span> &amp; IaC proof.
               </h2>
               <p className="mt-3 text-pretty text-sm leading-relaxed text-zinc-400 sm:text-base">
-                Trigger an AWS failover, test Linux guardrails, probe an air-gapped network, or
-                inspect the real Terraform &amp; Docker configs.
+                Simulate zero-trust subnet isolation, test AI CLI guardrails, probe an air-gapped network, or inspect the real hardening &amp; Docker configs.
               </p>
             </div>
 

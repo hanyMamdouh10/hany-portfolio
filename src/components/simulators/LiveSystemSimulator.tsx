@@ -206,20 +206,20 @@ function SmartPdfSim() {
           </text>
 
           <rect x="32" y="50" width="122" height="62" rx="6" fill="#0E121B" stroke={mode === "inference" ? "#10B981" : "#232836"} />
-          <text x="93" y="77" textAnchor="middle" fill="#FAFAFA" fontSize="10" fontWeight="600">pdf_extractor</text>
-          <text x="93" y="94" textAnchor="middle" fill="#94A3B8" fontSize="8.5" fontFamily="monospace">Isolated Parser</text>
+          <text x="93" y="77" textAnchor="middle" fill="#FAFAFA" fontSize="10" fontWeight="600">Marker OCR</text>
+          <text x="93" y="94" textAnchor="middle" fill="#94A3B8" fontSize="8.5" fontFamily="monospace">PDF Extractor</text>
 
           <rect x="184" y="50" width="122" height="62" rx="6" fill="#0E121B" stroke={mode === "inference" ? "#10B981" : "#232836"} />
-          <text x="245" y="77" textAnchor="middle" fill="#FAFAFA" fontSize="10" fontWeight="600">api_backend</text>
-          <text x="245" y="94" textAnchor="middle" fill="#94A3B8" fontSize="8.5" fontFamily="monospace">Orchestrator</text>
+          <text x="245" y="77" textAnchor="middle" fill="#FAFAFA" fontSize="10" fontWeight="600">PHP / Laravel</text>
+          <text x="245" y="94" textAnchor="middle" fill="#94A3B8" fontSize="8.5" fontFamily="monospace">API Orchestrator</text>
 
           <rect x="336" y="50" width="118" height="62" rx="6" fill="#0E121B" stroke="#232836" />
-          <text x="395" y="77" textAnchor="middle" fill="#FAFAFA" fontSize="10" fontWeight="600">mongodb</text>
-          <text x="395" y="94" textAnchor="middle" fill="#94A3B8" fontSize="8.5" fontFamily="monospace">Local Store</text>
+          <text x="395" y="77" textAnchor="middle" fill="#FAFAFA" fontSize="10" fontWeight="600">MongoDB</text>
+          <text x="395" y="94" textAnchor="middle" fill="#94A3B8" fontSize="8.5" fontFamily="monospace">Document Store</text>
 
           <rect x="64" y="156" width="144" height="68" rx="6" fill="#0E121B" stroke={mode === "inference" ? "#60A5FA" : "#232836"} />
-          <text x="136" y="185" textAnchor="middle" fill="#FAFAFA" fontSize="10" fontWeight="600">model_gateway</text>
-          <text x="136" y="202" textAnchor="middle" fill="#94A3B8" fontSize="8.5" fontFamily="monospace">Context Bounds</text>
+          <text x="136" y="185" textAnchor="middle" fill="#FAFAFA" fontSize="10" fontWeight="600">Nginx Gateway</text>
+          <text x="136" y="202" textAnchor="middle" fill="#94A3B8" fontSize="8.5" fontFamily="monospace">Reverse Proxy &amp; Guard</text>
 
           <rect
             x="244"
@@ -287,7 +287,7 @@ function SmartPdfSim() {
 }
 
 /* ========================================================================
-   4) TeachFlow AI Unified RAG + Redis Cache Simulator
+   3) NovaTech Enterprise Network & Zero-Trust Simulator
    ======================================================================== */
 function NovaTechNetSim() {
   const [firewallOn, setFirewallOn] = useState(true);

@@ -35,23 +35,23 @@ export function ArchitectureDiagram({ diagramId }: Props) {
           </text>
 
           <rect x="38" y="54" width="146" height="68" rx="8" fill={boxBg} stroke={accent} strokeWidth="1.2" />
-          <text x="111" y="84" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">smartpdf_extractor</text>
-          <text x="111" y="102" textAnchor="middle" fill={textMuted} fontSize="9" fontFamily="monospace">Isolated PDF Parser</text>
+          <text x="111" y="84" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">Marker OCR</text>
+          <text x="111" y="102" textAnchor="middle" fill={textMuted} fontSize="9" fontFamily="monospace">Isolated PDF Extractor</text>
 
           <rect x="226" y="54" width="148" height="68" rx="8" fill={boxBg} stroke={accent} strokeWidth="1.2" />
-          <text x="300" y="84" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">smartpdf_backend</text>
+          <text x="300" y="84" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">PHP / Laravel</text>
           <text x="300" y="102" textAnchor="middle" fill={textMuted} fontSize="9" fontFamily="monospace">API Orchestrator</text>
 
           <rect x="416" y="54" width="146" height="68" rx="8" fill={boxBg} stroke={stroke} strokeWidth="1.2" />
-          <text x="489" y="84" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">smartpdf_mongo</text>
-          <text x="489" y="102" textAnchor="middle" fill={textMuted} fontSize="9" fontFamily="monospace">Local Document Store</text>
+          <text x="489" y="84" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">MongoDB</text>
+          <text x="489" y="102" textAnchor="middle" fill={textMuted} fontSize="9" fontFamily="monospace">Document Store</text>
 
           <rect x="108" y="168" width="164" height="74" rx="8" fill={boxBg} stroke={indigo} strokeWidth="1.2" />
-          <text x="190" y="200" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">smartpdf_model</text>
-          <text x="190" y="218" textAnchor="middle" fill={textMuted} fontSize="9" fontFamily="monospace">Context &amp; Queue Guard</text>
+          <text x="190" y="200" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">Nginx Gateway</text>
+          <text x="190" y="218" textAnchor="middle" fill={textMuted} fontSize="9" fontFamily="monospace">Reverse Proxy &amp; Bounds</text>
 
           <rect x="314" y="168" width="210" height="74" rx="8" fill={boxBg} stroke={safe} strokeWidth="1.4" />
-          <text x="419" y="198" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">smartpdf_llama (llama.cpp)</text>
+          <text x="419" y="198" textAnchor="middle" fill={textMain} fontSize="10.5" fontWeight="600">llama.cpp Server</text>
           <text x="419" y="216" textAnchor="middle" fill={safe} fontSize="9" fontFamily="monospace">Qwen 2.5 7B · Q4_K_M GGUF</text>
 
           <line x1="184" y1="88" x2="224" y2="88" stroke={accent} strokeWidth="1.5" className="animate-flow" markerEnd="url(#arr-sp)" />
