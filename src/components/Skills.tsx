@@ -22,7 +22,7 @@ export function Skills() {
             Core cloud, systems, AI &amp; security stack.
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-zinc-400 sm:text-base">
-            Tools and platforms used daily to design, automate, deploy, and harden cloud, Linux, and containerized environments.
+            Tools and platforms applied to design, automate, deploy, and harden cloud, Linux, and containerized environments.
           </p>
         </div>
 
