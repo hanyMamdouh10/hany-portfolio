@@ -118,7 +118,7 @@ export const PROJECTS: ProjectItem[] = [
     category: "Linux Operations & Automation",
     title: "NovaShell (v1.4.0) — Policy-Gated AI Linux CLI Copilot",
     summary:
-      "Stateful terminal assistant and Debian-packaged CLI copilot accelerating Linux and cloud administration with deterministic safety middleware, secret redaction, and rollback.",
+      "Stateful terminal assistant and Debian-packaged CLI copilot accelerating Linux administration with deterministic safety middleware, secret redaction, and rollback.",
     architectureDecision:
       "Implemented a deterministic local policy and secret-redaction middleware (guard.py) outside the LLM instead of relying on prompt instructions—scrubbing API keys and blocking sensitive OS paths before context ingestion.",
     outcomes: [
