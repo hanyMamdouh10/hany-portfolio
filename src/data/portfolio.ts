@@ -94,7 +94,7 @@ export const PROJECTS: ProjectItem[] = [
     category: "Enterprise Networking & Linux",
     title: "NovaTech Solutions — Enterprise Infrastructure (v1.0.0)",
     summary:
-      "Production-hardened 6-module enterprise infrastructure on RHEL 10 (KVM/libvirt), applying cloud-grade subnet segmentation, stateful perimeter controls, core network services, and automated systemd observability.",
+      "Security-hardened 6-module enterprise infrastructure on RHEL 10 (KVM/libvirt), applying cloud-grade subnet segmentation, stateful perimeter controls, core network services, and automated systemd observability.",
     architectureDecision:
       "Architected a segmented 10.10.0.0/16 network and consolidated core enterprise services onto a hardened RHEL 10 KVM node (nt-core-01), enforcing kernel-level iptables isolation, firewalld source-restricted Rich Rules, SELinux domain boundaries, and ECDSA P-256 TLS.",
     outcomes: [
@@ -142,12 +142,12 @@ export const PROJECTS: ProjectItem[] = [
     category: "Private AI Infrastructure · Graduation Capstone",
     title: "SmartPDF — Air-Gapped Document Intelligence Stack",
     summary:
-      "Graduation capstone (Team Lead & AI/Security Architect): offline, five-container document-processing platform combining Marker OCR, PHP/Laravel, MongoDB, Nginx, and a fine-tuned Qwen 2.5 7B runtime on constrained hardware.",
+      "Graduation capstone (Team Lead & System/Security Lead): offline, five-container document-processing platform combining Marker OCR, PHP/Laravel, MongoDB, Nginx, and a fine-tuned Qwen 2.5 7B runtime on constrained hardware.",
     architectureDecision:
       "Decoupled Marker PDF extraction and PHP/Laravel API orchestration from the llama.cpp inference runtime, standardizing on 4-bit quantized GGUF weights (Q4_K_M) inside an internal-only Docker bridge to eliminate egress and isolate parser faults.",
     outcomes: [
       "Led end-to-end system architecture and security isolation across five Docker Compose services (Marker extractor, PHP/Laravel backend, MongoDB, Nginx gateway, and llama.cpp server).",
-      "Enforced air-gapped container networking (internal: true) with read-only root filesystems, guaranteeing zero external data leakage for sensitive documents.",
+      "Enforced air-gapped container networking (internal: true) with read-only root filesystems, isolating inference workloads from external network egress.",
       "Applied container-level CPU/memory cgroup caps and bounded 4K context windows for predictable host stability under concurrent summarization workloads.",
     ],
     metrics: [

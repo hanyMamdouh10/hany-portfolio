@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 
 const FILTERS: { id: ProjectFilter; label: string }[] = [
-  { id: "all", label: "All Systems ({PROJECTS.length})" },
+  { id: "all", label: `All Systems (${PROJECTS.length})` },
   { id: "containers-ai", label: "Containers & AI" },
   { id: "linux", label: "Linux Ops" },
 ];
