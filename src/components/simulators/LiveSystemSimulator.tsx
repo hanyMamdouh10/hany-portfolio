@@ -278,7 +278,7 @@ function SmartPdfSim() {
           </p>
         ) : (
           <p className="text-zinc-400">
-            [STANDBY] Click &quot;Run Local Qwen 2.5&quot; or &quot;Test Egress&quot; to verify air-gapped isolation.
+            [STANDBY] Click &quot;Run Local Qwen 2.5&quot; or &quot;Test Egress&quot; to verify zero external egress.
           </p>
         )}
       </div>

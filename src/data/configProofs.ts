@@ -48,7 +48,7 @@ def evaluate_command(cmd: str) -> Literal["ALLOW", "CONFIRM", "DENY"]:
   smartpdf: {
     filename: "docker-compose.yml",
     language: "YAML / Docker",
-    caption: "Air-gapped 5-service stack with Nginx gateway, internal inference bridge, and cgroup limits.",
+    caption: "Egress-isolated 5-service stack with Nginx gateway, internal inference bridge, and cgroup limits.",
     code: `services:
   nginx_gateway:
     image: nginx:alpine

@@ -140,22 +140,22 @@ export const PROJECTS: ProjectItem[] = [
     diagramId: "smartpdf",
     filterGroup: "containers-ai",
     category: "Private AI Infrastructure · Graduation Capstone",
-    title: "SmartPDF — Air-Gapped Document Intelligence Stack",
+    title: "SmartPDF — Egress-Isolated Document Intelligence Stack",
     summary:
-      "Graduation capstone (Team Lead & System/Security Lead): offline, five-container document-processing platform combining Marker OCR, PHP/Laravel, MongoDB, Nginx, and a fine-tuned Qwen 2.5 7B runtime on constrained hardware.",
+      "Graduation capstone (Team Lead & System/Security Lead): offline, five-container document-processing platform combining Marker OCR, PHP/Laravel, MongoDB, Nginx, and a 4-bit quantized Qwen 2.5 7B runtime on constrained hardware.",
     architectureDecision:
       "Decoupled Marker PDF extraction and PHP/Laravel API orchestration from the llama.cpp inference runtime, standardizing on 4-bit quantized GGUF weights (Q4_K_M) inside an internal-only Docker bridge to eliminate egress and isolate parser faults.",
     outcomes: [
       "Led end-to-end system architecture and security isolation across five Docker Compose services (Marker extractor, PHP/Laravel backend, MongoDB, Nginx gateway, and llama.cpp server).",
-      "Enforced air-gapped container networking (internal: true) with read-only root filesystems, isolating inference workloads from external network egress.",
+      "Enforced egress-isolated container networking (internal: true) with read-only root filesystems, isolating inference workloads from external network egress.",
       "Applied container-level CPU/memory cgroup caps and bounded 4K context windows for predictable host stability under concurrent summarization workloads.",
     ],
     metrics: [
       { label: "Architecture", value: "5-Service Compose" },
       { label: "Model Runtime", value: "Qwen 2.5 Q4_K_M" },
-      { label: "Data Privacy", value: "100% Air-Gapped" },
+      { label: "Data Privacy", value: "No External Egress" },
     ],
-    stack: ["Docker Compose", "Nginx", "llama.cpp", "Fine-Tuned Qwen 2.5 7B", "Marker OCR", "PHP / Laravel", "MongoDB"],
+    stack: ["Docker Compose", "Nginx", "llama.cpp", "4-Bit Qwen 2.5 7B", "Marker OCR", "PHP / Laravel", "MongoDB"],
     repoUrl: "https://github.com/hanyMamdouh10/Final-Project",
   },
 ];
@@ -209,11 +209,11 @@ export const SKILL_GROUPS: SkillGroup[] = [
   {
     id: "ai-data",
     title: "AI & Data Infrastructure",
-    subtitle: "Self-hosted LLM runtimes, air-gapped inference, and containerized data backends.",
+    subtitle: "Self-hosted LLM runtimes, egress-isolated inference, and containerized data backends.",
     skills: [
       "llama.cpp & Ollama",
       "GGUF Quantization (Q4_K_M)",
-      "Air-Gapped Docker Networks",
+      "Egress-Isolated Docker Networks",
       "PostgreSQL & pgvector",
       "Redis Caching & MongoDB",
       "RAG & Document Pipelines",

@@ -70,7 +70,7 @@ export function Projects() {
                 <span className="whitespace-nowrap">trade-offs</span> &amp; config proof.
               </h2>
               <p className="mt-3 text-pretty text-sm leading-relaxed text-zinc-400 sm:text-base">
-                Simulate zero-trust subnet isolation, test AI CLI guardrails, probe an air-gapped network, or inspect the real hardening &amp; Docker configs.
+                Simulate zero-trust subnet isolation, test AI CLI guardrails, probe an egress-isolated network, or inspect the real hardening &amp; Docker configs.
               </p>
             </div>
 
