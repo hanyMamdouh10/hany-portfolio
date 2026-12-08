@@ -182,7 +182,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
     subtitle: "Red Hat system administration, container orchestration, and shell automation.",
     skills: [
       "Red Hat Enterprise Linux 10",
-      "RHEL Admin I & II (RH124 / RH134)",
+      "RHEL Administration (RH124 / RH134)",
       "OpenShift & Kubernetes (Labs)",
       "Docker & Docker Compose",
       "LVM & XFS Block Storage",
@@ -203,7 +203,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       "Web & API Penetration Testing",
       "OWASP Top 10 / IDOR / SSRF / JWT",
       "LLM & AI Security Guardrails",
-      "Burp Suite Professional",
+      "Burp Suite",
     ],
   },
   {
@@ -236,7 +236,7 @@ export const CREDENTIALS: CredentialItem[] = [
   {
     id: "virtualization-redhat",
     category: "Virtualization & Linux",
-    title: "VMware vSphere Datacenter ICM & Red Hat System Admin I / II (RH124 · RH134)",
+    title: "VMware vSphere Datacenter ICM & Red Hat System Administration (RH124 · RH134)",
     organization: "VMware Hands-on Labs · Red Hat Enterprise Linux 10",
     status: "Coursework & Labs",
     details:
