@@ -56,7 +56,7 @@ export const ARCHITECTURE_PILLARS: PillarItem[] = [
     number: "01",
     title: "Multi-Cloud & Hybrid Design",
     description:
-      "Designing resilient VPC and datacenter topologies across AWS, Huawei Cloud, and VMware vSphere with clean subnet isolation and zero single points of failure.",
+      "Designing resilient VPC and datacenter topologies across AWS, Huawei Cloud, and VMware vSphere with clean subnet isolation and minimizing single points of failure.",
     deliverable: "AWS · Huawei Cloud · VMware vSphere",
   },
   {
@@ -64,7 +64,7 @@ export const ARCHITECTURE_PILLARS: PillarItem[] = [
     number: "02",
     title: "Pragmatic Trade-offs",
     description:
-      "Matching compute, storage, and container orchestration to real workload demands—balancing high availability with operational simplicity and predictable cost.",
+      "Matching compute, storage, and container orchestration to real workload demands — balancing high availability with operational simplicity and predictable cost.",
     deliverable: "Right-Sizing · Cloud Migration · HA",
   },
   {
@@ -80,7 +80,7 @@ export const ARCHITECTURE_PILLARS: PillarItem[] = [
     number: "04",
     title: "Security-by-Design",
     description:
-      "Applying hands-on Web, API, and AI penetration testing directly to cloud architecture—enforcing SELinux, least-privilege IAM, and zero-trust boundaries.",
+      "Applying hands-on Web, API, and AI penetration testing directly to cloud architecture — enforcing SELinux, least-privilege IAM, and zero-trust boundaries.",
     deliverable: "Zero-Trust IAM · SELinux · AppSec",
   },
 ];
