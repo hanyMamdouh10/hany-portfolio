@@ -148,7 +148,7 @@ export function Projects() {
                             }`}
                           >
                             <Code2 className="h-3.5 w-3.5" />
-                            <span>IaC &amp; Config</span>
+                            <span>Hardening Script</span>
                           </button>
                         </div>
 
