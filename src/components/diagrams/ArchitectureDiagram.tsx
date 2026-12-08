@@ -18,7 +18,7 @@ export function ArchitectureDiagram({ diagramId }: Props) {
     <div className="overflow-hidden rounded-xl border border-[var(--border)] bg-[#09090B] p-3.5">
       <div className="mb-2.5 flex items-center justify-between border-b border-[var(--border)] pb-2 font-mono-tech text-[10px] text-zinc-500">
         <span>SYSTEM TOPOLOGY // {diagramId.toUpperCase()}</span>
-        <span className="text-blue-400">PRODUCTION SPEC</span>
+        <span className="text-blue-400">ARCHITECTURE SPEC</span>
       </div>
 
       {diagramId === "smartpdf" && (
