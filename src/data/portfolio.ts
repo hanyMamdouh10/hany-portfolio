@@ -227,11 +227,11 @@ export const CREDENTIALS: CredentialItem[] = [
   {
     id: "multi-cloud-tracks",
     category: "Cloud Study Tracks",
-    title: "AWS Solutions Architect (SAA-C03), AWS Security & Huawei Cloud Migration",
+    title: "AWS Solutions Architect (SAA-C03), AWS Cloud Security Foundations & Huawei Cloud Migration",
     organization: "AWS Academy · Manara · Huawei Cloud HCCDP Curriculum",
     status: "In Progress",
     details:
-      "Hands-on architecture labs and exam preparation covering Multi-AZ VPC, IAM, AWS Security, and Huawei Cloud migration workflows.",
+      "Hands-on architecture labs and exam preparation covering Multi-AZ VPC, IAM, AWS Cloud Security Foundations, and Huawei Cloud migration workflows.",
   },
   {
     id: "virtualization-redhat",
@@ -254,7 +254,7 @@ export const CREDENTIALS: CredentialItem[] = [
   {
     id: "nti-cloud",
     category: "National Track",
-    title: "Digital Egypt Youth — Cloud Solutions & Network Security Internships",
+    title: "Digital Egypt Youth — Cloud Solutions & Network Security Training Program",
     organization: "National Telecommunication Institute (NTI)",
     status: "Completed",
     details:
@@ -263,7 +263,7 @@ export const CREDENTIALS: CredentialItem[] = [
   {
     id: "offensive-security",
     category: "Penetration Testing",
-    title: "Web, API & AI Penetration Testing · Top 10% TryHackMe · PortSwigger Labs",
+    title: "Web, API & AI Penetration Testing · TryHackMe & PortSwigger Labs",
     organization: "Continuous Offensive Security & Hardening Practice",
     status: "Active Practice",
     details:
