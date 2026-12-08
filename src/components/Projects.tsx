@@ -67,7 +67,7 @@ export function Projects() {
               </p>
               <h2 className="mt-2.5 text-balance text-2xl font-semibold tracking-[-0.025em] text-zinc-50 sm:text-3xl">
                 Test each system live — with{" "}
-                <span className="whitespace-nowrap">trade-offs</span> &amp; IaC proof.
+                <span className="whitespace-nowrap">trade-offs</span> &amp; config proof.
               </h2>
               <p className="mt-3 text-pretty text-sm leading-relaxed text-zinc-400 sm:text-base">
                 Simulate zero-trust subnet isolation, test AI CLI guardrails, probe an air-gapped network, or inspect the real hardening &amp; Docker configs.
