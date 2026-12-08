@@ -94,7 +94,7 @@ export const PROJECTS: ProjectItem[] = [
     category: "Enterprise Networking & Linux",
     title: "NovaTech Solutions — Enterprise Infrastructure (v1.0.0)",
     summary:
-      "Security-hardened 6-module enterprise infrastructure on RHEL 10 (KVM/libvirt), applying cloud-grade subnet segmentation, stateful perimeter controls, core network services, and automated systemd observability.",
+      "Hardened 6-module lab-grade enterprise infrastructure on RHEL 10 (KVM/libvirt), applying cloud-grade subnet segmentation, stateful perimeter controls, core network services, and automated systemd observability.",
     architectureDecision:
       "Architected a segmented 10.10.0.0/16 network and consolidated core enterprise services onto a hardened RHEL 10 KVM node (nt-core-01), enforcing kernel-level iptables isolation, firewalld source-restricted Rich Rules, SELinux domain boundaries, and ECDSA P-256 TLS.",
     outcomes: [
@@ -209,7 +209,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
   {
     id: "ai-data",
     title: "AI & Data Infrastructure",
-    subtitle: "Self-hosted LLM runtimes, air-gapped inference, and production data backends.",
+    subtitle: "Self-hosted LLM runtimes, air-gapped inference, and containerized data backends.",
     skills: [
       "llama.cpp & Ollama",
       "GGUF Quantization (Q4_K_M)",
