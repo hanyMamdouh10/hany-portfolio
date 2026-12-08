@@ -19,10 +19,10 @@ export function ArchitecturePillars() {
             ARCHITECTURE APPROACH
           </p>
           <h2 className="mt-2.5 text-2xl font-semibold tracking-[-0.025em] text-zinc-50 sm:text-3xl">
-            How I design production cloud systems.
+            How I design resilient cloud &amp; Linux systems.
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-zinc-400 sm:text-base">
-            Grounded in Well-Architected principles — balancing uptime, operational simplicity,
+            Grounded in Well-Architected principles — balancing availability, operational clarity,
             cost discipline, and built-in security.
           </p>
         </div>

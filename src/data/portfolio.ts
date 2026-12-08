@@ -56,7 +56,7 @@ export const ARCHITECTURE_PILLARS: PillarItem[] = [
     number: "01",
     title: "Multi-Cloud & Hybrid Design",
     description:
-      "Designing resilient VPC and datacenter topologies across AWS, Huawei Cloud, and VMware vSphere with clean subnet isolation and minimizing single points of failure.",
+      "Designing fault-tolerant VPC and virtualized topologies across AWS, Huawei Cloud, and VMware vSphere with clean subnet isolation and reduced single points of failure.",
     deliverable: "AWS · Huawei Cloud · VMware vSphere",
   },
   {
@@ -72,7 +72,7 @@ export const ARCHITECTURE_PILLARS: PillarItem[] = [
     number: "03",
     title: "Enterprise Linux & OpenShift",
     description:
-      "Standardizing production operations on Red Hat Enterprise Linux 10, OpenShift, Kubernetes, and automated Python/Bash verification pipelines.",
+      "Building repeatable Linux and container environments on Red Hat Enterprise Linux 10, OpenShift, and Kubernetes backed by automated Python and Bash verification.",
     deliverable: "RHEL 10 · OpenShift · Kubernetes",
   },
   {
@@ -80,7 +80,7 @@ export const ARCHITECTURE_PILLARS: PillarItem[] = [
     number: "04",
     title: "Security-by-Design",
     description:
-      "Applying hands-on Web, API, and AI penetration testing directly to cloud architecture — enforcing SELinux, least-privilege IAM, and zero-trust boundaries.",
+      "Applying hands-on Web, API, and AI security testing directly to infrastructure design — enforcing SELinux, least-privilege IAM, and network segmentation.",
     deliverable: "Zero-Trust IAM · SELinux · AppSec",
   },
 ];
