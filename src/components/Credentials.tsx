@@ -10,7 +10,7 @@ export function Credentials() {
             EDUCATION &amp; TRAINING
           </p>
           <h2 className="mt-2.5 text-2xl font-semibold tracking-[-0.025em] text-zinc-50 sm:text-3xl">
-            Cloud tracks, certifications &amp; academic foundation.
+            Cloud tracks, training &amp; academic foundation.
           </h2>
         </div>
 
