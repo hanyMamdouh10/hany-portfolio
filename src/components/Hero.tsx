@@ -29,7 +29,7 @@ export function Hero() {
           <div className="lg:col-span-7">
             <div className="inline-flex items-center gap-2.5 rounded-full border border-white/[0.08] bg-white/[0.03] px-3.5 py-1.5 text-xs text-zinc-300">
               <span className="h-2 w-2 rounded-full bg-emerald-400" />
-              <span>Available for Cloud Solutions &amp; Infrastructure Roles</span>
+              <span>Available for Cloud &amp; Infrastructure Engineering Roles</span>
             </div>
 
             <h1 className="mt-6 text-4xl font-semibold tracking-[-0.03em] text-[#f3f2ee] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08]">
@@ -39,15 +39,15 @@ export function Hero() {
 
             <p className="mt-6 max-w-2xl text-base leading-[1.75] text-zinc-300/85 sm:text-[17.5px]">
               I&apos;m <strong className="font-medium text-[#f3f2ee]">{PROFILE.name}</strong>, a{" "}
-              <strong className="font-medium text-[#f3f2ee]">Cloud & Infrastructure Engineer</strong>{" "}
-              focused on <span className="text-zinc-100">AWS</span> and{" "}
-              <span className="text-zinc-100">Huawei Cloud</span> architectures,{" "}
-              <span className="text-zinc-100">VMware vSphere</span> virtualization,{" "}
-              <span className="text-zinc-100">Red Hat Enterprise Linux</span>, and{" "}
-              <span className="text-zinc-100">OpenShift / Kubernetes</span> orchestration. Grounded
-              in hands-on penetration testing and cloud security, I bridge infrastructure design and
-              offensive security to build systems that scale cleanly and stay protected in
-              production.
+              <strong className="font-medium text-[#f3f2ee]">Cloud &amp; Infrastructure Engineer</strong>{" "}
+              and Computer Science graduate (June 2026), currently completing NTI&apos;s 420-hour Cloud
+              Solutions Architect program across <span className="text-zinc-100">RHEL</span>,{" "}
+              <span className="text-zinc-100">VMware vSphere 8</span>,{" "}
+              <span className="text-zinc-100">AWS</span>,{" "}
+              <span className="text-zinc-100">Docker / Kubernetes / OpenShift</span>, and{" "}
+              <span className="text-zinc-100">Huawei Cloud</span>. I combine Linux administration and
+              Python/Bash automation with Web/API and Network Security fundamentals to deploy and harden
+              scalable environments.
             </p>
 
             {/* Primary & Secondary Actions */}
@@ -111,7 +111,7 @@ export function Hero() {
                     <p className="text-sm font-semibold text-[#f3f2ee]">{PROFILE.name}</p>
                     <p className="mt-0.5 flex items-center gap-1.5 text-xs text-zinc-400">
                       <MapPin className="h-3.5 w-3.5 text-sky-400/80" />
-                      <span>Cairo, Egypt · Remote &amp; On-Site</span>
+                      <span>Giza, Egypt · Remote &amp; On-Site</span>
                     </p>
                   </div>
 
@@ -152,20 +152,20 @@ export function Hero() {
         <div className="mt-16 grid grid-cols-1 gap-6 border-t border-[var(--border)] pt-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           {[
             {
-              label: "Multi-Cloud Architecture",
-              value: "AWS & Huawei Cloud (In Progress)",
+              label: "Cloud & Virtualization",
+              value: "AWS · Huawei Cloud · VMware vSphere 8",
             },
             {
-              label: "Virtualization & Linux",
-              value: "VMware vSphere 8 · RHEL 10 (RH124/134)",
+              label: "Operating Systems",
+              value: "RHEL · Ubuntu Linux · Windows",
             },
             {
-              label: "Containers & Orchestration",
-              value: "OpenShift · Kubernetes · Docker",
+              label: "Containers & Automation",
+              value: "Docker · Kubernetes · OpenShift · Python/Bash",
             },
             {
-              label: "Security & Pentesting",
-              value: "Zero-Trust IAM · Web, API & AI Security",
+              label: "Networking & Security",
+              value: "CCNA · Cloud & Linux Security · OWASP Top 10",
             },
           ].map((item) => (
             <div key={item.label}>

@@ -7,10 +7,10 @@ export function Credentials() {
       <Reveal className="mx-auto max-w-[1360px] px-6 sm:px-10 lg:px-14">
         <div className="mb-10 max-w-2xl">
           <p className="font-mono-tech text-xs font-medium tracking-wider text-blue-400">
-            EDUCATION &amp; TRAINING
+            TRAINING, EXPERIENCE &amp; EDUCATION
           </p>
           <h2 className="mt-2.5 text-2xl font-semibold tracking-[-0.025em] text-zinc-50 sm:text-3xl">
-            Cloud tracks, training &amp; academic foundation.
+            Intensive cloud training, teaching experience &amp; academic foundation.
           </h2>
         </div>
 
@@ -31,7 +31,7 @@ export function Credentials() {
                 <p className="text-xs leading-relaxed text-zinc-400">{item.details}</p>
               </div>
               <div className="md:col-span-2 md:text-right">
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-2.5 py-0.5 font-mono-tech text-[11px] text-emerald-400">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-2.5 py-0.5 font-mono-tech text-[11px] whitespace-nowrap text-emerald-400">
                   <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                   {item.status}
                 </span>

@@ -16,13 +16,13 @@ const jetbrainsMono = JetBrains_Mono({
 
 const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
   ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : "http://localhost:3000";
+  : "https://hanymamdouh10.github.io/hany-portfolio";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Hany Mamdouh — Cloud & Infrastructure Engineer",
   description:
-    "Cloud & Infrastructure Engineer designing scalable AWS infrastructures, enterprise Linux automation, containerized RAG pipelines, and air-gapped private AI stacks.",
+    "Cloud & Infrastructure Engineer specializing in RHEL, VMware vSphere 8, AWS, Huawei Cloud, Docker/Kubernetes/OpenShift, Python/Bash automation, and Cloud & Network Security.",
 };
 
 export default function RootLayout({
