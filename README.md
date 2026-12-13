@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hany Mamdouh: Portfolio
 
-## Getting Started
+**Live site: https://hanymamdouh10.github.io/hany-portfolio/**
 
-First, run the development server:
+A Next.js portfolio for a Cloud & Infrastructure Engineer, built around one idea: instead of describing systems in bullet points, let a visitor run them. Three interactive simulators (zero-trust subnet isolation, an AI CLI guardrail, an egress-isolated container stack) sit next to the hardening scripts and Docker configs they come from.
+
+## Sections
+
+- **Hero and stack strip**: current focus and tooling at a glance.
+- **Approach**: multi-cloud and hybrid design, trade-offs, enterprise Linux and containers, security by design.
+- **Live system simulators**: NovaTech policy drift, NovaShell guardrail checks, SmartPDF egress isolation, each with a trade-off panel and a link to the real config.
+- **Projects**: NovaTech Solutions, NovaShell, SmartPDF.
+- **Training and education**: NTI Cloud Solutions Architect program, CCNA, cloud and network security training, degree.
+
+## Stack
+
+- Next.js 16 (App Router), React 19, TypeScript
+- Tailwind CSS 4, lucide-react
+- Security headers in `next.config.ts` (CSP, HSTS, frame options, referrer policy, permissions policy)
+- Static export, deployed to GitHub Pages
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build and deploy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+`.github/workflows/deploy-pages.yml` builds the site and publishes it to GitHub Pages on every push to `main`. `scripts/prepare-pages-build.mjs` prepares the static export for the Pages subpath.
 
-To learn more about Next.js, take a look at the following resources:
+## Layout
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+src/app/          pages, layout and metadata
+src/components/   sections and interactive simulators
+src/data/         project and training content
+public/           images and static assets
+scripts/          Pages build preparation
+Containerfile     multi-stage Node 20 Alpine image (npm start on port 3000)
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Links
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Live site: https://hanymamdouh10.github.io/hany-portfolio/
+- Projects: [NovaTech](https://github.com/hanyMamdouh10/novatech-enterprise-infrastructure) · [NovaShell](https://github.com/hanyMamdouh10/novashell) · [SmartPDF](https://github.com/hanyMamdouh10/Final-Project)
+- Contact: hanymmdouh55@gmail.com
