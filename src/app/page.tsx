@@ -8,7 +8,7 @@ import { ContactFooter } from "@/components/ContactFooter";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[var(--bg-page)] text-[var(--text-main)]">
+    <div className="min-h-screen overflow-x-clip bg-[var(--bg-page)] text-[var(--text-main)]">
       <Navbar />
       <main>
         <Hero />

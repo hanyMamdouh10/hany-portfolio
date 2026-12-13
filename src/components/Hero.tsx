@@ -23,21 +23,21 @@ export function Hero() {
       <div className="pointer-events-none absolute inset-0 hero-dots" />
       <div className="pointer-events-none absolute inset-0 hero-glow" />
 
-      <div className="relative mx-auto max-w-[1360px] px-6 pt-14 pb-16 sm:px-10 sm:pt-20 sm:pb-20 lg:px-14">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+      <div className="relative mx-auto max-w-[1360px] px-4 pt-10 pb-14 sm:px-10 sm:pt-20 sm:pb-20 lg:px-14">
+        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
           {/* Left Column: Calm, Executive Narrative */}
-          <div className="lg:col-span-7">
-            <div className="inline-flex items-center gap-2.5 rounded-full border border-white/[0.08] bg-white/[0.03] px-3.5 py-1.5 text-xs text-zinc-300">
-              <span className="h-2 w-2 rounded-full bg-emerald-400" />
-              <span>Available for Cloud &amp; Infrastructure Engineering Roles</span>
+          <div className="min-w-0 lg:col-span-7">
+            <div className="inline-flex max-w-full items-center gap-2 rounded-full border border-white/[0.08] bg-white/[0.03] px-3 py-1.5 text-[11px] text-zinc-300 sm:gap-2.5 sm:px-3.5 sm:text-xs">
+              <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-400" />
+              <span className="leading-snug">Available for Cloud &amp; Infrastructure Engineering Roles</span>
             </div>
 
-            <h1 className="mt-6 text-4xl font-semibold tracking-[-0.03em] text-[#f3f2ee] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08]">
+            <h1 className="mt-5 text-3xl font-semibold tracking-[-0.03em] text-[#f3f2ee] sm:mt-6 sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08]">
               Designing resilient cloud &amp; enterprise infrastructure,{" "}
               <span className="text-sky-300/90">hardened from day one.</span>
             </h1>
 
-            <p className="mt-6 max-w-2xl text-base leading-[1.75] text-zinc-300/85 sm:text-[17.5px]">
+            <p className="mt-5 max-w-2xl text-[15px] leading-[1.75] text-zinc-300/85 sm:mt-6 sm:text-[17.5px]">
               I&apos;m <strong className="font-medium text-[#f3f2ee]">{PROFILE.name}</strong>, a{" "}
               <strong className="font-medium text-[#f3f2ee]">Cloud &amp; Infrastructure Engineer</strong>{" "}
               and Computer Science graduate (June 2026), currently completing NTI&apos;s 420-hour Cloud
@@ -51,10 +51,10 @@ export function Hero() {
             </p>
 
             {/* Primary & Secondary Actions */}
-            <div className="mt-9 flex flex-wrap items-center gap-4">
+            <div className="mt-7 flex flex-wrap items-center gap-3 sm:mt-9 sm:gap-4">
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 rounded-xl bg-sky-500/90 px-5 py-3 text-sm font-medium text-zinc-950 transition-colors hover:bg-sky-400"
+                className="inline-flex items-center gap-2 rounded-xl bg-sky-500/90 px-4 py-2.5 text-sm font-medium text-zinc-950 transition-colors hover:bg-sky-400 sm:px-5 sm:py-3"
               >
                 <span>Explore Live Systems</span>
                 <ArrowRight className="h-4 w-4" />
@@ -62,7 +62,7 @@ export function Hero() {
 
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/[0.1] bg-white/[0.03] px-5 py-3 text-sm font-medium text-zinc-200 transition-colors hover:border-white/[0.2] hover:bg-white/[0.06]"
+                className="inline-flex items-center gap-2 rounded-xl border border-white/[0.1] bg-white/[0.03] px-4 py-2.5 text-sm font-medium text-zinc-200 transition-colors hover:border-white/[0.2] hover:bg-white/[0.06] sm:px-5 sm:py-3"
               >
                 <Mail className="h-4 w-4 text-zinc-400" />
                 <span>Get in Touch</span>
@@ -71,18 +71,18 @@ export function Hero() {
               <button
                 type="button"
                 onClick={handleCopyEmail}
-                className="inline-flex items-center gap-2 rounded-xl px-3 py-2.5 font-mono-tech text-xs text-zinc-400 transition-colors hover:text-zinc-200"
+                className="inline-flex max-w-full items-center gap-2 rounded-xl px-2 py-2 font-mono-tech text-xs text-zinc-400 transition-colors hover:text-zinc-200 sm:px-3 sm:py-2.5"
                 title="Copy email address"
               >
                 {copied ? (
                   <>
-                    <Check className="h-3.5 w-3.5 text-emerald-400" />
+                    <Check className="h-3.5 w-3.5 shrink-0 text-emerald-400" />
                     <span className="text-emerald-400">Copied email</span>
                   </>
                 ) : (
                   <>
-                    <Copy className="h-3.5 w-3.5" />
-                    <span>{PROFILE.email}</span>
+                    <Copy className="h-3.5 w-3.5 shrink-0" />
+                    <span className="truncate">{PROFILE.email}</span>
                   </>
                 )}
               </button>
@@ -90,7 +90,7 @@ export function Hero() {
           </div>
 
           {/* Right Column: Minimalist, Eye-Comfort Portrait Card */}
-          <div className="mx-auto w-full max-w-[320px] lg:col-span-5 lg:ml-auto lg:max-w-[350px]">
+          <div className="mx-auto w-full max-w-[300px] min-w-0 sm:max-w-[320px] lg:col-span-5 lg:ml-auto lg:max-w-[350px]">
             <div className="card-elevated overflow-hidden rounded-2xl border border-white/[0.08] shadow-2xl shadow-black/30">
               <div className="relative aspect-[4/4.15] w-full overflow-hidden bg-[#14171d]">
                 <Image
@@ -105,17 +105,17 @@ export function Hero() {
                 <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#14171d] via-[#14171d]/40 to-transparent" />
               </div>
 
-              <div className="px-5 py-4">
+              <div className="px-4 py-4 sm:px-5">
                 <div className="flex items-center justify-between gap-3">
-                  <div>
-                    <p className="text-sm font-semibold text-[#f3f2ee]">{PROFILE.name}</p>
+                  <div className="min-w-0">
+                    <p className="truncate text-sm font-semibold text-[#f3f2ee]">{PROFILE.name}</p>
                     <p className="mt-0.5 flex items-center gap-1.5 text-xs text-zinc-400">
-                      <MapPin className="h-3.5 w-3.5 text-sky-400/80" />
-                      <span>Giza, Egypt · Remote &amp; On-Site</span>
+                      <MapPin className="h-3.5 w-3.5 shrink-0 text-sky-400/80" />
+                      <span className="truncate">Giza, Egypt · Remote &amp; On-Site</span>
                     </p>
                   </div>
 
-                  <div className="flex items-center gap-2">
+                  <div className="flex shrink-0 items-center gap-2">
                     <a
                       href={PROFILE.github}
                       target="_blank"
@@ -149,7 +149,7 @@ export function Hero() {
         </div>
 
         {/* Clean 4-Column Core Focus Bar */}
-        <div className="mt-16 grid grid-cols-1 gap-6 border-t border-[var(--border)] pt-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+        <div className="mt-12 grid grid-cols-1 gap-5 border-t border-[var(--border)] pt-7 sm:mt-16 sm:grid-cols-2 sm:gap-6 sm:pt-8 lg:grid-cols-4 lg:gap-8">
           {[
             {
               label: "Cloud & Virtualization",
@@ -168,7 +168,7 @@ export function Hero() {
               value: "CCNA · Cloud & Linux Security · OWASP Top 10",
             },
           ].map((item) => (
-            <div key={item.label}>
+            <div key={item.label} className="min-w-0">
               <p className="text-xs text-zinc-400">{item.label}</p>
               <p className="mt-1.5 text-sm font-medium text-[#eceae4]">{item.value}</p>
             </div>

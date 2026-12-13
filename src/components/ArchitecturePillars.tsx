@@ -12,9 +12,9 @@ const PILLAR_ICONS: Record<PillarItem["id"], typeof Network> = {
 
 export function ArchitecturePillars() {
   return (
-    <section id="approach" className="border-b border-[var(--border)] py-20 sm:py-24">
-      <Reveal className="mx-auto max-w-[1360px] px-6 sm:px-10 lg:px-14">
-        <div className="mb-12 max-w-2xl">
+    <section id="approach" className="border-b border-[var(--border)] py-16 sm:py-24">
+      <Reveal className="mx-auto max-w-[1360px] px-4 sm:px-10 lg:px-14">
+        <div className="mb-10 max-w-2xl sm:mb-12">
           <p className="font-mono-tech text-xs font-medium tracking-wider text-blue-400">
             ARCHITECTURE APPROACH
           </p>
@@ -33,9 +33,9 @@ export function ArchitecturePillars() {
             return (
               <SpotlightCard
                 key={pillar.id}
-                className="card-elevated rounded-2xl border border-[var(--border)] transition-all duration-300 hover:-translate-y-0.5 hover:border-blue-500/40"
+                className="card-elevated min-w-0 overflow-hidden rounded-2xl border border-[var(--border)] transition-all duration-300 hover:-translate-y-0.5 hover:border-blue-500/40"
               >
-                <div className="flex h-full flex-col justify-between p-6">
+                <div className="flex h-full flex-col justify-between p-5 sm:p-6">
                   <div>
                     <div className="flex items-center justify-between">
                       <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-blue-500/20 bg-blue-500/10 text-blue-400 transition-colors group-hover:border-blue-400/40 group-hover:bg-blue-500/15">

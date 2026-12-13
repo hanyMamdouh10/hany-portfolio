@@ -2,15 +2,12 @@
 
 import { useState } from "react";
 import { DiagramId } from "@/data/portfolio";
-import { Zap, RotateCcw, Play, ShieldAlert, Terminal, Activity } from "lucide-react";
+import { Play, ShieldAlert, Terminal } from "lucide-react";
 
 interface Props {
   diagramId: DiagramId;
 }
 
-/* ========================================================================
-   1) AWS Multi-AZ Failover Simulator (Sleek Dark Blue + Emerald Theme)
-   ======================================================================== */
 type Verdict = "ALLOW" | "CONFIRM" | "DENY";
 
 function evaluateNovaCommand(raw: string): { verdict: Verdict; output: string } {
@@ -77,16 +74,16 @@ function NovaShellSim() {
   };
 
   return (
-    <div className="flex flex-col overflow-hidden rounded-xl border border-[var(--border)] bg-[#090B10] text-zinc-100">
-      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] bg-[#0E1118] px-4 py-2.5 font-mono-tech text-[11px]">
-        <div className="flex items-center gap-2 text-zinc-300">
-          <Terminal className="h-3.5 w-3.5 text-blue-400" />
-          <span>NOVASHELL LIVE GUARD // TRY ANY COMMAND</span>
+    <div className="flex min-w-0 flex-col overflow-hidden rounded-xl border border-[var(--border)] bg-[#090B10] text-zinc-100">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] bg-[#0E1118] px-3.5 py-2.5 font-mono-tech text-[10.5px] sm:px-4 sm:text-[11px]">
+        <div className="flex min-w-0 items-center gap-2 text-zinc-300">
+          <Terminal className="h-3.5 w-3.5 shrink-0 text-blue-400" />
+          <span className="truncate">NOVASHELL LIVE GUARD</span>
         </div>
-        <span className="text-emerald-400">36/36 PYTEST PASS</span>
+        <span className="shrink-0 text-emerald-400">36/36 PYTEST PASS</span>
       </div>
 
-      <div className="flex flex-wrap items-center gap-1.5 border-b border-[var(--border)] bg-[#0B0E14] px-4 py-2 font-mono-tech text-[10.5px]">
+      <div className="flex flex-wrap items-center gap-1.5 border-b border-[var(--border)] bg-[#0B0E14] px-3.5 py-2 font-mono-tech text-[10.5px] sm:px-4">
         <span className="text-zinc-500">TRY:</span>
         {["df -h", "docker ps", "systemctl restart nginx", "cat .env", "rm -rf /"].map((preset) => (
           <button
@@ -100,11 +97,11 @@ function NovaShellSim() {
         ))}
       </div>
 
-      <div className="min-h-[210px] space-y-3 p-4 font-mono-tech text-[11.5px]">
+      <div className="min-h-[190px] space-y-3 p-3.5 font-mono-tech text-[11px] sm:min-h-[210px] sm:p-4 sm:text-[11.5px]">
         {entries.map((entry, idx) => (
-          <div key={`${entry.cmd}-${idx}`} className="space-y-1">
+          <div key={`${entry.cmd}-${idx}`} className="min-w-0 space-y-1">
             <div className="flex items-center justify-between gap-2">
-              <div className="truncate text-zinc-100">
+              <div className="min-w-0 truncate text-zinc-100">
                 <span className="text-blue-400">nova$</span> {entry.cmd}
               </div>
               <span
@@ -119,7 +116,7 @@ function NovaShellSim() {
                 {entry.verdict}
               </span>
             </div>
-            <pre className="whitespace-pre-wrap pl-3 text-[11px] leading-relaxed text-zinc-400">
+            <pre className="max-w-full overflow-x-auto whitespace-pre-wrap break-words pl-2 text-[10.5px] leading-relaxed text-zinc-400 sm:pl-3 sm:text-[11px]">
               {entry.output}
             </pre>
           </div>
@@ -131,19 +128,19 @@ function NovaShellSim() {
           e.preventDefault();
           runCmd(input);
         }}
-        className="flex items-center gap-2 border-t border-[var(--border)] bg-[#06070A] px-4 py-2.5 font-mono-tech text-xs"
+        className="flex items-center gap-2 border-t border-[var(--border)] bg-[#06070A] px-3.5 py-2.5 font-mono-tech text-xs sm:px-4"
       >
-        <span className="text-blue-400">nova$</span>
+        <span className="shrink-0 text-blue-400">nova$</span>
         <input
           type="text"
           value={input}
           onChange={(e) => setInput(e.target.value)}
-          placeholder="Type a Linux command (e.g. cat .env, df -h) & press Enter..."
-          className="w-full bg-transparent text-zinc-100 placeholder-zinc-600 focus:outline-none"
+          placeholder="Try: cat .env, df -h..."
+          className="min-w-0 flex-1 bg-transparent text-zinc-100 placeholder-zinc-600 focus:outline-none"
         />
         <button
           type="submit"
-          className="rounded-md bg-blue-500 px-3 py-1 text-[10.5px] font-medium text-white hover:bg-blue-400"
+          className="shrink-0 rounded-md bg-blue-500 px-3 py-1 text-[10.5px] font-medium text-white hover:bg-blue-400"
         >
           Run
         </button>
@@ -152,23 +149,20 @@ function NovaShellSim() {
   );
 }
 
-/* ========================================================================
-   3) SmartPDF Air-Gapped Inference & Egress Simulator
-   ======================================================================== */
 function SmartPdfSim() {
   const [mode, setMode] = useState<"idle" | "inference" | "blocked">("idle");
 
   return (
-    <div className="flex flex-col overflow-hidden rounded-xl border border-[var(--border)] bg-[#090B10] text-zinc-100">
-      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] bg-[#0E1118] px-4 py-2.5 font-mono-tech text-[11px]">
+    <div className="flex min-w-0 flex-col overflow-hidden rounded-xl border border-[var(--border)] bg-[#090B10] text-zinc-100">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] bg-[#0E1118] px-3.5 py-2.5 font-mono-tech text-[10.5px] sm:px-4 sm:text-[11px]">
         <span className="text-zinc-300">AIR-GAPPED DOCKER NETWORK // INTERNAL: TRUE</span>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
             onClick={() => setMode("inference")}
             className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2.5 py-1 text-[10.5px] font-medium text-emerald-300 ring-1 ring-emerald-500/40 hover:bg-emerald-500/25"
           >
-            <Play className="h-3 w-3" />
+            <Play className="h-3 w-3 shrink-0" />
             <span>Run Local Qwen 2.5</span>
           </button>
           <button
@@ -176,14 +170,17 @@ function SmartPdfSim() {
             onClick={() => setMode("blocked")}
             className="inline-flex items-center gap-1 rounded-md bg-blue-500 px-2.5 py-1 text-[10.5px] font-medium text-white hover:bg-blue-400"
           >
-            <ShieldAlert className="h-3 w-3" />
+            <ShieldAlert className="h-3 w-3 shrink-0" />
             <span>Test Egress</span>
           </button>
         </div>
       </div>
 
-      <div className="p-3.5">
-        <svg viewBox="0 0 600 260" className="h-auto w-full" role="img" aria-label="SmartPDF Air-Gapped Network Simulator">
+      <div className="overflow-x-auto p-3 sm:p-3.5">
+        <p className="mb-1.5 font-mono-tech text-[10px] text-zinc-500 sm:hidden">
+          Swipe diagram horizontally →
+        </p>
+        <svg viewBox="0 0 600 260" className="h-auto w-full min-w-[500px] sm:min-w-0" role="img" aria-label="SmartPDF Air-Gapped Network Simulator">
           <defs>
             <marker id="sp-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
               <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981" />
@@ -267,17 +264,17 @@ function SmartPdfSim() {
         </svg>
       </div>
 
-      <div className="border-t border-[var(--border)] bg-[#06070A] px-4 py-3 font-mono-tech text-[11px]">
+      <div className="border-t border-[var(--border)] bg-[#06070A] px-3.5 py-3 font-mono-tech text-[10.5px] sm:px-4 sm:text-[11px]">
         {mode === "blocked" ? (
-          <p className="text-rose-400">
+          <p className="break-words text-rose-400">
             [EGRESS DENIED] Outbound packet dropped at Docker bridge (internal: true) — 0 bytes leaked outside host.
           </p>
         ) : mode === "inference" ? (
-          <p className="text-emerald-400">
+          <p className="break-words text-emerald-400">
             [OFFLINE OK] Parsed 18-page PDF → Qwen 2.5 Q4_K_M summarized locally in 2.4s · RAM 4.6 GB / 6.0 GB cgroup cap.
           </p>
         ) : (
-          <p className="text-zinc-400">
+          <p className="break-words text-zinc-400">
             [STANDBY] Click &quot;Run Local Qwen 2.5&quot; or &quot;Test Egress&quot; to verify zero external egress.
           </p>
         )}
@@ -286,49 +283,46 @@ function SmartPdfSim() {
   );
 }
 
-/* ========================================================================
-   3) NovaTech Enterprise Network & Zero-Trust Simulator
-   ======================================================================== */
 function NovaTechNetSim() {
   const [firewallOn, setFirewallOn] = useState(true);
 
   const logs = firewallOn
     ? [
-        "[PING]  hr-pc (10.10.10.50) → fin-pc (10.10.20.50)       : 100% DROP (iptables FORWARD)",
-        "[SMB2]  hr_user1 → //10.10.40.10/Finance               : NT_STATUS_ACCESS_DENIED",
-        "[HTTPS] portal.novatech.local/status.html (ECDSA P-256): 200 OK · 0 Active Alerts",
-        "[AUDIT] SELinux Enforcing + 6 Rich Rules + auditd      : 12/12 PASSED (RHEL 10)",
+        "[PING] hr-pc (10.10.10.50) → fin-pc (10.10.20.50) : 100% DROP (iptables FORWARD)",
+        "[SMB2] hr_user1 → //10.10.40.10/Finance : NT_STATUS_ACCESS_DENIED",
+        "[HTTPS] portal.novatech.local/status.html (ECDSA P-256) : 200 OK · 0 Active Alerts",
+        "[AUDIT] SELinux Enforcing + 6 Rich Rules + auditd : 12/12 PASSED (RHEL 10)",
       ]
     : [
-        "[WARN]  iptables FORWARD DROP & firewalld Rich Rules disabled — lateral risk",
-        "[PING]  hr-pc (10.10.10.50) → fin-pc (10.10.20.50)       : REACHABLE (East-West Exposure)",
-        "[HTTPS] portal.novatech.local (10.10.40.10)            : 200 OK (0.4ms)",
+        "[WARN] iptables FORWARD DROP & firewalld Rich Rules disabled — lateral risk",
+        "[PING] hr-pc (10.10.10.50) → fin-pc (10.10.20.50) : REACHABLE (East-West Exposure)",
+        "[HTTPS] portal.novatech.local (10.10.40.10) : 200 OK (0.4ms)",
       ];
 
   return (
-    <div className="flex flex-col overflow-hidden rounded-xl border border-[var(--border)] bg-[#090B10] text-zinc-100">
-      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] bg-[#0E1118] px-4 py-2.5 font-mono-tech text-[11px]">
+    <div className="flex min-w-0 flex-col overflow-hidden rounded-xl border border-[var(--border)] bg-[#090B10] text-zinc-100">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] bg-[#0E1118] px-3.5 py-2.5 font-mono-tech text-[10.5px] sm:px-4 sm:text-[11px]">
         <span className="text-blue-400">NOVATECH · RHEL 10 &amp; ZERO-TRUST LAB (v1.0.0)</span>
         <button
           type="button"
           onClick={() => setFirewallOn((v) => !v)}
-          className="inline-flex items-center gap-1.5 rounded-md border border-zinc-700 bg-zinc-900 px-2.5 py-1 text-[11px] text-zinc-200 hover:border-blue-500"
+          className="inline-flex shrink-0 items-center gap-1.5 rounded-md border border-zinc-700 bg-zinc-900 px-2.5 py-1 text-[10.5px] text-zinc-200 hover:border-blue-500 sm:text-[11px]"
         >
           <ShieldAlert className="h-3.5 w-3.5 text-blue-400" />
           <span>{firewallOn ? "Simulate Policy Drift" : "Enforce Hardening"}</span>
         </button>
       </div>
-      <div className="space-y-2 p-4 font-mono-tech text-xs">
+      <div className="space-y-2 overflow-x-auto p-3.5 font-mono-tech text-[11px] leading-relaxed sm:p-4 sm:text-xs">
         {logs.map((line) => (
           <p
             key={line}
-            className={
+            className={`break-words ${
               line.includes("DROP") || line.includes("ACCESS_DENIED") || line.includes("12/12 PASSED")
                 ? "text-emerald-400"
                 : line.includes("WARN") || line.includes("Exposure")
-                ? "text-rose-400"
-                : "text-zinc-300"
-            }
+                  ? "text-rose-400"
+                  : "text-zinc-300"
+            }`}
           >
             {line}
           </p>
@@ -338,9 +332,6 @@ function NovaTechNetSim() {
   );
 }
 
-/* ========================================================================
-   6) NovaCorp vSphere 8 HA Failover Simulator
-   ======================================================================== */
 export function LiveSystemSimulator({ diagramId }: Props) {
   if (diagramId === "novashell") return <NovaShellSim />;
   if (diagramId === "smartpdf") return <SmartPdfSim />;
