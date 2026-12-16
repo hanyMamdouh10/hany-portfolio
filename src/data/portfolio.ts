@@ -43,7 +43,7 @@ export interface CredentialItem {
 export const PROFILE = {
   name: "Hany Mamdouh",
   title: "Cloud & Infrastructure Engineer",
-  location: "Giza, Egypt (Remote, Hybrid & On-Site)",
+  location: "Toukh, Qalyubia, Egypt (Remote, Hybrid & On-Site)",
   email: "hanymmdouh55@gmail.com",
   github: "https://github.com/hanyMamdouh10",
   linkedin: "https://www.linkedin.com/in/hany-mamdouh-3251872b7",

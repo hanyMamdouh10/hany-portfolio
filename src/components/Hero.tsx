@@ -111,7 +111,7 @@ export function Hero() {
                     <p className="truncate text-sm font-semibold text-[#f3f2ee]">{PROFILE.name}</p>
                     <p className="mt-0.5 flex items-center gap-1.5 text-xs text-zinc-400">
                       <MapPin className="h-3.5 w-3.5 shrink-0 text-sky-400/80" />
-                      <span className="truncate">Giza, Egypt · Remote &amp; On-Site</span>
+                      <span className="truncate">Toukh, Qalyubia, Egypt</span>
                     </p>
                   </div>
 
@@ -153,24 +153,30 @@ export function Hero() {
           {[
             {
               label: "Cloud & Virtualization",
-              value: "AWS · Huawei Cloud · VMware vSphere 8",
+              lines: ["AWS · Huawei Cloud", "VMware\u00A0vSphere\u00A08"],
             },
             {
               label: "Operating Systems",
-              value: "RHEL · Ubuntu Linux · Windows",
+              lines: ["RHEL · Ubuntu Linux", "Windows"],
             },
             {
               label: "Containers & Automation",
-              value: "Docker · Kubernetes · OpenShift · Python/Bash",
+              lines: ["Docker · Kubernetes", "OpenShift · Python/Bash"],
             },
             {
               label: "Networking & Security",
-              value: "CCNA · Cloud & Linux Security · OWASP Top 10",
+              lines: ["CCNA · OWASP\u00A0Top\u00A010", "Cloud & Linux Security"],
             },
           ].map((item) => (
             <div key={item.label} className="min-w-0">
               <p className="text-xs text-zinc-400">{item.label}</p>
-              <p className="mt-1.5 text-sm font-medium text-[#eceae4]">{item.value}</p>
+              <div className="mt-1.5 text-sm font-medium leading-relaxed text-[#eceae4]">
+                {item.lines.map((line) => (
+                  <span key={line} className="block">
+                    {line}
+                  </span>
+                ))}
+              </div>
             </div>
           ))}
         </div>
