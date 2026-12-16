@@ -111,7 +111,7 @@ export function Hero() {
                     <p className="truncate text-sm font-semibold text-[#f3f2ee]">{PROFILE.name}</p>
                     <p className="mt-0.5 flex items-center gap-1.5 text-xs text-zinc-400">
                       <MapPin className="h-3.5 w-3.5 shrink-0 text-sky-400/80" />
-                      <span className="truncate">Toukh, Qalyubia, Egypt</span>
+                      <span className="truncate">Giza, Egypt</span>
                     </p>
                   </div>
 
