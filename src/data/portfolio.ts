@@ -165,7 +165,7 @@ export const PROJECTS: ProjectItem[] = [
       { label: "Data Privacy", value: "No External Egress" },
     ],
     stack: ["Docker Compose", "Nginx", "llama.cpp", "4-Bit Qwen 2.5 7B", "Marker OCR", "PHP / Laravel", "MongoDB"],
-    repoUrl: "https://github.com/hanyMamdouh10/Final-Project",
+    repoUrl: "https://github.com/hanyMamdouh10/smartpdf-isolated-stack",
   },
 ];
 
